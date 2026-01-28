@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block title %}Paket{% endblock %}
+
+{% block sidebar %}
+  <div class="sb-head">
+
+    <div class="sb-title">
+      <h1>Billastning</h1>
+      <p>Lista paket</p>
+    </div>
+  </div>
+
+  <div class="sb-body">
+        <div class="card">
+      <a class="btn" href="{{'/'}}">Tillbaka</a>
+    </div>
+    <div class="card">
+      <p class="k">Filter</p>
+      <div class="chips">
+        <label class="chip">
+          <input id="f_assigned" type="checkbox" checked style="accent-color: var(--accent2);" />
+            Tilldelade
+        </label>
+        <label class="chip">
+          <input id="f_unassigned" type="checkbox" checked style="accent-color: var(--accent2);" />
+            Otilldelade
+        </label>
+     
+      </div>
+    </div>
+
+  </div>
+{% endblock %}
+
+{% block main %}
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <h2>Paket</h2>
+      
+      </div>
+      <div class="hint">Totalt: <strong>{{ paket|length }}</strong></div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric">
+        <p class="k">Tilldelade</p>
+        <div class="v">
+          {{ paket|selectattr('bil', 'defined')|list|length }}
+          <small>st</small>
+        </div>
+      </div>
+      <div class="metric">
+        <p class="k">Otilldelade</p>
+        <div class="v">
+          {{ paket|rejectattr('bil', 'defined')|list|length }}
+          <small>st</small>
+        </div>
+      </div>
+      <div class="metric">
+        <p class="k">Total vikt</p>
+        <div class="v">
+          {{ (paket|sum(attribute='vikt'))|round(2) }}
+          <small>kg</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="list">
+    <div class="list-head">
+      <strong>Lista</strong>
+      <span class="hint">Visar <span id="count">{{ paket|length }}</span> paket</span>
+    </div>
+
+    <div class="rows" id="rows">
+      {% for p in paket %}
+      {% set assigned = (p.bil is defined) %}
+      {% set deadline = p.deadline %}
+      {% set fort = p.fortjanst %}
+      {% set vikt = p.vikt %}
+      {% set vol = p.volym %}
+
+    
+
+      <details class="row"
+               data-id="{{ p.id }}"
+               data-bil="{{ p.bil if assigned else '' }}"
+               data-deadline="{{ deadline }}"
+               data-assigned="{{ 1 if assigned else 0 }}">
+        <summary>
+          <div class="id">
+            <span>{{ p.id }}</span>
+          </div>
+
+          <div class="kv">
+            <div class="label">Bil</div>
+            <div class="value">
+              {% if assigned %}
+                {{ p.bil }}
+              {% else %}
+                <span class="pill warn">Otilldelad</span>
+              {% endif %}
+            </div>
+          </div>
+
+          <div class="kv">
+            <div class="label">Vikt</div>
+            <div class="value">{{ vikt }} kg</div>
+          </div>
+
+          <div class="kv">
+            <div class="label">Deadline</div>
+            <div class="value">{{ deadline }}</div>
+          </div>
+        </summary>
+
+        <div class="detail">
+          <div class="detail-grid">
+            <div class="panel">
+              <p class="k">Info</p>
+              <div class="kv" style="margin-bottom:10px;">
+                <div class="label">Volym</div>
+                <div class="value">{{ vol }} m³</div>
+              </div>
+
+              <div class="kv" style="margin-bottom:10px;">
+                <div class="label">Förtjänst</div>
+                <div class="value">{{ fort }}</div>
+              </div>
+
+            </div>
+
+            <div class="panel">
+              <p class="k">Rådata</p>
+              <pre style="margin:0; white-space:pre-wrap; color:rgba(244,246,255,.9);">
+            {{ p|tojson(indent=2) }}
+              </pre>
+            </div>
+          </div>
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <footer>
+    <span>Billastning</span>
+  </footer>
+<script>
+  (function () {
+    const rowsWrap = document.getElementById("rows");
+    const countEl  = document.getElementById("count");
+    const cbAssigned   = document.getElementById("f_assigned");
+    const cbUnassigned = document.getElementById("f_unassigned");
+
+    if (!rowsWrap || !countEl || !cbAssigned || !cbUnassigned) return;
+
+    const rows = Array.from(rowsWrap.querySelectorAll(".row"));
+
+    function applyFilter() {
+      const showAssigned = cbAssigned.checked;
+      const showUnassigned = cbUnassigned.checked;
+
+      let visible = 0;
+
+      for (const row of rows) {
+        const isAssigned = row.dataset.assigned === "1";
+
+        const shouldShow =
+          (isAssigned && showAssigned) ||
+          (!isAssigned && showUnassigned);
+
+        row.style.display = shouldShow ? "" : "none";
+
+        if (shouldShow) visible++;
+        else row.open = false; 
+      }
+      countEl.textContent = String(visible);
+    }
+
+    cbAssigned.addEventListener("change", applyFilter);
+    cbUnassigned.addEventListener("change", applyFilter);
+
+    applyFilter();
+  })();
+</script>
+{% endblock %}

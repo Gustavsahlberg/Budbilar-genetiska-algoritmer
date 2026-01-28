@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Budbil – Maxvärden{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+
+{% endblock %}
+
+{% block main %}
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Maxvärden från paketlistan</h1>
+      <div class="subtitle">Översikt över maxvärden i din data</div>
+    </div>
+  </header>
+
+  <section class="card">
+    <div class="card-inner">
+      <ul class="stats">
+        <li class="stat">
+          <span class="label">Maxprofit</span>
+          <div class="value">
+            {{ maxprofit }}
+            <span class="pill">Förtjänst</span>
+          </div>
+        </li>
+
+        <li class="stat">
+          <span class="label">Maxvikt</span>
+          <div class="value">
+            {{ maxvikt }}
+            <span class="pill">kg</span>
+          </div>
+        </li>
+
+        <li class="stat">
+          <span class="label">Maxvolym</span>
+          <div class="value">
+            {{ maxvolym }}
+            <span class="pill">m³</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="cta-wrap">
+    <a href="/billastning" class="cta-btn">Billlastnings planering</a>
+    
+    <a href="/paketlista" class="cta-btn">Lista med paketen</a>
+
+    <a href="/paketstatestik" class="cta-btn">Statestik</a>
+  </div>
+
+</div>
+{% endblock %}

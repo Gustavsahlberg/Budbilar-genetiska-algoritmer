@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+
+{% block title %}Paketstatistik{% endblock %}
+
+{% block sidebar %}
+  <div class="sb-body">
+    <div class="card">
+      <a class="btn" href="{{'/' }}">Tillbaka</a>
+    </div>
+  </div>
+{% endblock %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/statestik.css') }}">
+{% endblock %}
+
+{% block main %}
+<section class="pstats">
+
+  <header class="pstats__header">
+    <h1>Paketstatistik</h1>
+    <p>Jämförelse mellan paket utan bil och med bil.</p>
+  </header>
+
+  <div class="pstats__grid">
+
+    <!-- UTAN BIL -->
+    <article class="pcard pcard--utan">
+      <header class="pcard__head">
+        <span class="pcard__badge">UB</span>
+        <div class="pcard__titles">
+          <h2>{{ utan.name }}</h2>
+          <p>Paket utan bil</p>
+        </div>
+      </header>
+
+      <section class="pblock">
+        <h3>Vikt</h3>
+
+        <dl class="pstats3">
+          <div>
+            <dt>Medelvärde</dt>
+            <dd>{{ "%.2f"|format(utan.medel_vikt) }}</dd>
+          </div>
+          <div>
+            <dt>Varians</dt>
+            <dd>{{ "%.2f"|format(utan.varians_vikt) }}</dd>
+          </div>
+          <div>
+            <dt>Standardavvikelse</dt>
+            <dd>{{ "%.2f"|format(utan.std_vikt) }}</dd>
+          </div>
+        </dl>
+
+        <figure class="pimg">
+          <img src="{{ url_for('static', filename='status/hist_vikt_Utan bil.png') }}"
+               alt="Histogram vikt utan bil" loading="lazy">
+          <figcaption>Viktfördelning (utan bil)</figcaption>
+        </figure>
+      </section>
+
+      <hr class="psep">
+
+      <section class="pblock">
+        <h3>Förtjänst</h3>
+
+        <dl class="pstats3">
+          <div>
+            <dt>Medelvärde</dt>
+            <dd>{{ "%.2f"|format(utan.medel_fortjanst) }}</dd>
+          </div>
+          <div>
+            <dt>Varians</dt>
+            <dd>{{ "%.2f"|format(utan.varians_fortjanst) }}</dd>
+          </div>
+          <div>
+            <dt>Standardavvikelse</dt>
+            <dd>{{ "%.2f"|format(utan.std_fortjanst) }}</dd>
+          </div>
+        </dl>
+
+        <figure class="pimg">
+          <img src="{{ url_for('static', filename='status/hist_fortjanst_Utan bil.png') }}"
+               alt="Histogram förtjänst utan bil" loading="lazy">
+          <figcaption>Förtjänstfördelning (utan bil)</figcaption>
+        </figure>
+      </section>
+    </article>
+
+    <!-- MED BIL -->
+    <article class="pcard pcard--med">
+      <header class="pcard__head">
+        <span class="pcard__badge">MB</span>
+        <div class="pcard__titles">
+          <h2>{{ med.name }}</h2>
+          <p>Paket med bil</p>
+        </div>
+      </header>
+
+      <section class="pblock">
+        <h3>Vikt</h3>
+
+        <dl class="pstats3">
+          <div>
+            <dt>Medelvärde</dt>
+            <dd>{{ "%.2f"|format(med.medel_vikt) }}</dd>
+          </div>
+          <div>
+            <dt>Varians</dt>
+            <dd>{{ "%.2f"|format(med.varians_vikt) }}</dd>
+          </div>
+          <div>
+            <dt>Standardavvikelse</dt>
+            <dd>{{ "%.2f"|format(med.std_vikt) }}</dd>
+          </div>
+        </dl>
+
+        <figure class="pimg">
+          <img src="{{ url_for('static', filename='status/hist_vikt_Med bil.png') }}"
+               alt="Histogram vikt med bil" loading="lazy">
+          <figcaption>Viktfördelning (med bil)</figcaption>
+        </figure>
+      </section>
+
+      <hr class="psep">
+
+      <section class="pblock">
+        <h3>Förtjänst</h3>
+
+        <dl class="pstats3">
+          <div>
+            <dt>Medelvärde</dt>
+            <dd>{{ "%.2f"|format(med.medel_fortjanst) }}</dd>
+          </div>
+          <div>
+            <dt>Varians</dt>
+            <dd>{{ "%.2f"|format(med.varians_fortjanst) }}</dd>
+          </div>
+          <div>
+            <dt>Standardavvikelse</dt>
+            <dd>{{ "%.2f"|format(med.std_fortjanst) }}</dd>
+          </div>
+        </dl>
+
+        <figure class="pimg">
+          <img src="{{ url_for('static', filename='status/hist_fortjanst_Med bil.png') }}"
+               alt="Histogram förtjänst med bil" loading="lazy">
+          <figcaption>Förtjänstfördelning (med bil)</figcaption>
+        </figure>
+      </section>
+    </article>
+
+  </div>
+
+</section>
+{% endblock %}

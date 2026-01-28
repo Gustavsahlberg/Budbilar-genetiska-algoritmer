@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+
+{% block title %}Billastning{% endblock %}
+
+{% block sidebar %}
+  <div class="sb-body">
+    <div class="card">
+      <form method="post" action="{{ url_for('budbil_bp.start_billastning') }}" style="margin:0;">
+        <button type="submit" class="btn primary">Starta script (manuelt)</button>
+      </form>
+      <div style="height:10px;"></div>
+      <a class="btn" href="{{'/' }}">Tillbaka</a>
+    </div>
+  </div>
+{% endblock %}
+
+{% block main %}
+
+  <!-- OVERVIEW -->
+  <section class="hero">
+
+    {% set ns = namespace(total_profit=0, total_antal=0, max_fill=0) %}
+    {% for key, b in bilar.items() %}
+      {% set weight_cap = 800 %}
+      {% set volume_cap = 1000 %}
+      {% set ns.total_profit = ns.total_profit + (b.profit or 0) %}
+      {% set ns.total_antal  = ns.total_antal  + (b.antal or 0) %}
+
+    {% endfor %}
+<div class="metrics">
+      <div class="metric">
+        <p class="k">Totalt Förtjänst kvar i lager</p>
+        <div class="v">{{maxprofit - ns.total_profit }} <small>Förtjänst</small></div>
+      </div>  
+      <div class="metric">
+        <p class="k">Totalt antal paket kvar i lager</p>
+        <div class="v">{{ total_antal_paket - ns.total_antal }} <small>st</small></div>
+      </div>
+            <div class="metric">
+        <p class="k">Totalt straffavgift kvar i lager</p>
+        <div class="v">{{ Total_straffavgift + (straff + ns.total_profit)}} <small>st</small></div>
+      </div>
+    </div>
+    <div class="metrics">
+      <div class="metric">
+        <p class="k">Totalt Förtjänst i budbilarna (med straffavgift)</p>
+        <div class="v">{{ ns.total_profit - (straff + ns.total_profit)}} <small>Förtjänst</small></div>
+      </div>
+      <div class="metric">
+        <p class="k">Totalt antal paket i budbilarna</p>
+        <div class="v">{{ ns.total_antal }} <small>st</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIST -->
+  <section class="list">
+    <div class="list-head">
+      <strong>Budbilar</strong>
+      <span class="hint">Klicka på en bilrad för detaljer</span>
+    </div>
+
+    <div class="rows">
+      {% for key, b in bilar.items() %}
+        {% set bil_id = key|int + 1 %}
+        {% set weight_cap = 800 %}
+        {% set volume_cap = 1000 %}
+
+        <details class="row">
+          <summary style="--p: {{ fill_pct }};">
+            <div class="id">
+              <span>Budbil {{ bil_id }}</span>
+            </div>
+
+            <div class="kv">
+              <span class="label">Profit</span>
+              <span class="value">{{ b.profit }}</span>
+            </div>
+
+            <div class="kv">
+              <span class="label">Antal</span>
+              <span class="value">{{ b.antal }} st</span>
+            </div>
+
+          </summary>
+
+          <div class="detail">
+
+            <!-- SYMMETRISK TOPP: VIKT + VOLYM -->
+            <div class="detail-grid">
+              <div class="panel">
+                <p class="k">Vikt</p>
+                <div class="imgbox">
+                  <img
+                    src="{{ url_for('static', filename='status/vikt_bil_' ~ key ~ '.png') }}"
+                    alt="Vikt Bil {{ bil_id }}"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div class="panel">
+                <p class="k">Volym</p>
+                <div class="imgbox">
+                  <img
+                    src="{{ url_for('static', filename='status/volym_bil_' ~ key ~ '.png') }}"
+                    alt="Volym Bil {{ bil_id }}"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- NYCKELTAL UNDER (FULL BREDD) -->
+            <div class="panel">
+              <p class="k">Nyckeltal</p>
+
+              <div class="nyckeltal-grid">
+                <div class="card soft">
+                  <p class="k" style="margin-bottom:6px;">Summering</p>
+                  <div class="kvlist">
+                    <div class="kvrow">
+                      <strong>Profit</strong>
+                      <span>{{ b.profit }}</span>
+                    </div>
+                    <div class="kvrow">
+                      <strong>Antal</strong>
+                      <span>{{ b.antal }} st</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card soft">
+                  <p class="k" style="margin-bottom:6px;">Kapacitet</p>
+                  <div class="kvlist">
+                    <div class="kvrow">
+                      <span>Vikt max</span>
+                      <strong>{{ weight_cap }}</strong>
+                    </div>
+                    <div class="kvrow">
+                      <span>Volym max</span>
+                      <strong>{{ volume_cap }}</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <footer>
+    <span>Billastning • Kontrollrum</span>
+    <span><a href="{{'#'}}">Uppdatera</a></span>
+  </footer>
+
+{% endblock %}
