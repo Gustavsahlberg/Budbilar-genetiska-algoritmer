@@ -3,158 +3,183 @@
 {% block title %}Billastning{% endblock %}
 
 {% block sidebar %}
-  <div class="sb-body">
-    <div class="card">
-      <form method="post" action="{{ url_for('budbil_bp.start_billastning') }}" style="margin:0;">
-        <button type="submit" class="btn primary">Starta script (manuelt)</button>
-      </form>
-      <div style="height:10px;"></div>
-      <a class="btn" href="{{'/' }}">Tillbaka</a>
-    </div>
-  </div>
+  <form method="post" action="{{ url_for('budbil_bp.start_billastning') }}" style="margin:0;">
+    <button type="submit" class="btn primary">Starta script</button>
+  </form>
+  <a class="btn" href="{{ '/' }}">Tillbaka</a>
 {% endblock %}
 
 {% block main %}
 
-  <!-- OVERVIEW -->
-  <section class="hero">
+  {# summera totals från bilar #}
+  {% set ns = namespace(total_profit=0, total_antal=0) %}
+  {% for key, b in bilar.items() %}
+    {% set ns.total_profit = ns.total_profit + (b.profit or 0) %}
+    {% set ns.total_antal  = ns.total_antal  + (b.antal  or 0) %}
+  {% endfor %}
 
-    {% set ns = namespace(total_profit=0, total_antal=0, max_fill=0) %}
-    {% for key, b in bilar.items() %}
-      {% set weight_cap = 800 %}
-      {% set volume_cap = 1000 %}
-      {% set ns.total_profit = ns.total_profit + (b.profit or 0) %}
-      {% set ns.total_antal  = ns.total_antal  + (b.antal or 0) %}
+  <!-- ÖVERSIKT -->
+  <section class="panel">
+    <p class="k">Översikt</p>
 
-    {% endfor %}
-<div class="metrics">
-      <div class="metric">
-        <p class="k">Totalt Förtjänst kvar i lager</p>
-        <div class="v">{{maxprofit - ns.total_profit }} <small>Förtjänst</small></div>
-      </div>  
-      <div class="metric">
-        <p class="k">Totalt antal paket kvar i lager</p>
-        <div class="v">{{ total_antal_paket - ns.total_antal }} <small>st</small></div>
+    <div class="statlist">
+      <div class="statrow">
+        <strong>Förtjänst kvar i lager</strong>
+        <div class="value">{{ (maxprofit or 0) - (ns.total_profit or 0) }}</div>
       </div>
-            <div class="metric">
-        <p class="k">Totalt straffavgift kvar i lager</p>
-        <div class="v">{{ Total_straffavgift + (straff + ns.total_profit)}} <small>st</small></div>
+
+      <div class="statrow">
+        <strong>Antal paket kvar i lager</strong>
+        <div class="value">{{ (total_antal_paket or 0) - (ns.total_antal or 0) }}</div>
       </div>
-    </div>
-    <div class="metrics">
-      <div class="metric">
-        <p class="k">Totalt Förtjänst i budbilarna (med straffavgift)</p>
-        <div class="v">{{ ns.total_profit - (straff + ns.total_profit)}} <small>Förtjänst</small></div>
+
+      <div class="statrow">
+        <strong>Straffavgift kvar i lager</strong>
+        <div class="value">{{ (Total_straffavgift or 0) + ((straff or 0) + (ns.total_profit or 0)) }}</div>
       </div>
-      <div class="metric">
-        <p class="k">Totalt antal paket i budbilarna</p>
-        <div class="v">{{ ns.total_antal }} <small>st</small></div>
+
+      <div class="statrow">
+        <strong>Förtjänst i budbilarna med straffavgift</strong>
+        <div class="value">{{ (ns.total_profit or 0) - ((straff or 0) + (ns.total_profit or 0)) }}</div>
+      </div>
+
+      <div class="statrow">
+        <strong>Antal paket i budbilarna</strong>
+        <div class="value">{{ ns.total_antal or 0 }}</div>
       </div>
     </div>
   </section>
 
-  <!-- LIST -->
-  <section class="list">
-    <div class="list-head">
-      <strong>Budbilar</strong>
-      <span class="hint">Klicka på en bilrad för detaljer</span>
-    </div>
 
-    <div class="rows">
+  <!-- BUDBILAR + PAKET PER BIL -->
+  <section class="panel">
+    <p class="k">Budbilar</p>
+
+    <div class="statlist">
       {% for key, b in bilar.items() %}
         {% set bil_id = key|int + 1 %}
-        {% set weight_cap = 800 %}
-        {% set volume_cap = 1000 %}
+        {% set bil_paket = paket_med_bil.get(bil_id, []) %}
 
-        <details class="row">
-          <summary style="--p: {{ fill_pct }};">
-            <div class="id">
-              <span>Budbil {{ bil_id }}</span>
-            </div>
-
-            <div class="kv">
-              <span class="label">Profit</span>
-              <span class="value">{{ b.profit }}</span>
-            </div>
-
-            <div class="kv">
-              <span class="label">Antal</span>
-              <span class="value">{{ b.antal }} st</span>
-            </div>
-
+        <details class="pkg">
+          <summary class="pkghead">
+            <div class="pkgid">Budbil {{ bil_id }}</div>
+            <div class="pkgtxt">Profit: {{ b.profit or 0 }}</div>
+            <div class="pkgtxt">Antal: {{ b.antal or 0 }} st</div>
           </summary>
 
-          <div class="detail">
+          <div class="pkgbody">
 
-            <!-- SYMMETRISK TOPP: VIKT + VOLYM -->
-            <div class="detail-grid">
-              <div class="panel">
-                <p class="k">Vikt</p>
-                <div class="imgbox">
-                  <img
-                    src="{{ url_for('static', filename='status/vikt_bil_' ~ key ~ '.png') }}"
-                    alt="Vikt Bil {{ bil_id }}"
-                    loading="lazy"
-                  />
+            <!-- ALL INFO FÖRST -->
+            <div class="twocol">
+              <div class="panel" style="padding:12px;">
+                <p class="k">Info</p>
+
+                <div class="statlist">
+                  {% for kk, vv in b.items() %}
+                    <div class="statrow">
+                      <strong>{{ kk }}</strong>
+                      <div class="value" style="font-size:18px;">{{ vv }}</div>
+                    </div>
+                  {% endfor %}
                 </div>
               </div>
 
-              <div class="panel">
-                <p class="k">Volym</p>
-                <div class="imgbox">
+              <div class="panel" style="padding:12px;">
+                <p class="k">Diagram</p>
+                <div class="imgstack">
                   <img
+                    class="img"
+                    src="{{ url_for('static', filename='status/vikt_bil_' ~ key ~ '.png') }}"
+                    alt="Vikt bil {{ bil_id }}"
+                    loading="lazy"
+                  />
+                  <img
+                    class="img"
                     src="{{ url_for('static', filename='status/volym_bil_' ~ key ~ '.png') }}"
-                    alt="Volym Bil {{ bil_id }}"
+                    alt="Volym bil {{ bil_id }}"
                     loading="lazy"
                   />
                 </div>
               </div>
             </div>
 
-            <!-- NYCKELTAL UNDER (FULL BREDD) -->
-            <div class="panel">
-              <p class="k">Nyckeltal</p>
+            <!-- SEN ALLA PAKET I BILEN -->
+            <div class="panel" style="padding:12px;">
+              <p class="k">Paket i budbil {{ bil_id }}</p>
 
-              <div class="nyckeltal-grid">
-                <div class="card soft">
-                  <p class="k" style="margin-bottom:6px;">Summering</p>
-                  <div class="kvlist">
-                    <div class="kvrow">
-                      <strong>Profit</strong>
-                      <span>{{ b.profit }}</span>
-                    </div>
-                    <div class="kvrow">
-                      <strong>Antal</strong>
-                      <span>{{ b.antal }} st</span>
-                    </div>
-                  </div>
-                </div>
+              {% if bil_paket and bil_paket|length > 0 %}
+                <div class="pkglist">
+                  {% for p in bil_paket %}
+                    <details class="pkg">
+                      <summary class="pkghead">
+                        <div class="pkgid">Paket {{ p.get("id", loop.index) }}</div>
+                        <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst", 0) }}</div>
+                        <div class="pkgtxt">Vikt: {{ p.get("vikt", 0) }}</div>
+                      </summary>
 
-                <div class="card soft">
-                  <p class="k" style="margin-bottom:6px;">Kapacitet</p>
-                  <div class="kvlist">
-                    <div class="kvrow">
-                      <span>Vikt max</span>
-                      <strong>{{ weight_cap }}</strong>
-                    </div>
-                    <div class="kvrow">
-                      <span>Volym max</span>
-                      <strong>{{ volume_cap }}</strong>
-                    </div>
-                  </div>
+                      <div class="pkgbody">
+                        {% for k, v in p.items() %}
+                          <div class="kvline">
+                            <span class="k" style="margin:0;">{{ k }}</span>
+                            <strong>{{ v }}</strong>
+                          </div>
+                        {% endfor %}
+                      </div>
+                    </details>
+                  {% endfor %}
                 </div>
-              </div>
+              {% else %}
+                <div class="k" style="margin:0;">Inga paket i den här budbilen</div>
+              {% endif %}
             </div>
 
           </div>
         </details>
+
       {% endfor %}
     </div>
   </section>
+  <!-- PAKET UTAN BIL (KOLLAPSAD) -->
+  <section class="panel">
+    <p class="k">Lager</p>
 
-  <footer>
-    <span>Billastning • Kontrollrum</span>
-    <span><a href="{{'#'}}">Uppdatera</a></span>
-  </footer>
+    <details class="pkg">
+      <summary class="pkghead">
+        <div class="pkgid">Paket utan bil</div>
+        <div class="pkgtxt">
+          Antal: {{ paket_utan_bil|length if paket_utan_bil else 0 }} st
+        </div>
+        <div class="pkgtxt">
+          Klicka för att visa
+        </div>
+      </summary>
 
+      <div class="pkgbody">
+        {% if paket_utan_bil and paket_utan_bil|length > 0 %}
+          <div class="pkglist">
+            {% for p in paket_utan_bil %}
+              <details class="pkg">
+                <summary class="pkghead">
+                  <div class="pkgid">Paket {{ p.get("id", loop.index) }}</div>
+                  <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst", p.get("profit", 0)) }}</div>
+                  <div class="pkgtxt">Vikt: {{ p.get("vikt", 0) }}</div>
+                </summary>
+
+                <div class="pkgbody">
+                  {% for k, v in p.items() %}
+                    <div class="kvline">
+                      <span class="k" style="margin:0;">{{ k }}</span>
+                      <strong>{{ v }}</strong>
+                    </div>
+                  {% endfor %}
+                </div>
+              </details>
+            {% endfor %}
+          </div>
+        {% else %}
+          <div class="k" style="margin:0;">Inga paket utan bil</div>
+        {% endif %}
+      </div>
+    </details>
+  </section>
 {% endblock %}

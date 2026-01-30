@@ -3,32 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-
   <title>{% block title %}Billastning{% endblock %}</title>
-
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-
   {% block extra_head %}{% endblock %}
 </head>
 
 <body>
-  <div class="app">
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">Billastning</div>
+      <nav class="nav">
+        {% block sidebar %}{% endblock %}
+      </nav>
+    </div>
+  </header>
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      {% block sidebar %}
-      <!-- sidebar här -->
-      {% endblock %}
-    </aside>
-
-    <!-- MAIN -->
-    <main class="main">
-      {% block main %}
-      <!-- main content här -->
-      {% endblock %}
-    </main>
-
-  </div>
+  <main class="page">
+    {% block main %}{% endblock %}
+  </main>
 
   {% block scripts %}{% endblock %}
 </body>

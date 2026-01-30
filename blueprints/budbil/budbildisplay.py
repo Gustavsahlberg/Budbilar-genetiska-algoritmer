@@ -1,10 +1,9 @@
-from flask import Flask, render_template, Blueprint,request,redirect,url_for
+from flask import render_template, Blueprint,request,redirect,url_for
 from threading import Thread
-import random
-import csv
-from .budbil import maxprofit,maxvikt,maxvolym,package,total_antal_paket, Total_straffavgift
+from collections import defaultdict
 import json
-from .paket_json import analysera_paket
+from funktioner.budbil.paket_json import analysera_paket
+from funktioner.budbil.budbil import maxprofit,maxvikt,maxvolym,package,total_antal_paket, Total_straffavgift
   
 budbil_bp = Blueprint("budbil_bp", __name__)
 
@@ -25,7 +24,23 @@ def budbilcalc():
     with open("static/bilar/straff.json", encoding="utf-8") as s:
         straff = json.load(s) 
         straff = straff["straff"]
-    return render_template("budbilar/budbilcalc.html", bilar=bilar,total_antal_paket=total_antal_paket,maxprofit=maxprofit,straff=straff,Total_straffavgift=Total_straffavgift)
+    with open("static/bilar/paket_utan_bil.json","r",encoding="utf-8") as f:
+        paket_utan_bil = json.load(f)
+    with open("static/bilar/paket_med_bil.json","r",encoding="utf-8") as fa:
+        b = json.load(fa)
+    paket_med_bil = defaultdict(list)
+    for bil in b:
+        paket_med_bil[bil["bil"]].append(bil)
+        
+    return render_template(
+        "budbilar/budbilcalc.html", 
+        bilar=bilar,
+        total_antal_paket=total_antal_paket,
+        maxprofit=maxprofit,straff=straff,
+        Total_straffavgift=Total_straffavgift,
+        paket_utan_bil=paket_utan_bil,
+        paket_med_bil=paket_med_bil,
+        )
 
 
 
@@ -42,15 +57,3 @@ def statestik():
     utan = analysera_paket("static/bilar/paket_utan_bil.json","Utan bil")
     med = analysera_paket("static/bilar/paket_med_bil.json","Med bil")
     return render_template("budbilar/statestik.html",utan=utan,med=med)
-
-
-
-@budbil_bp.route("/paketlista")
-def paketlista():
-    with open("static/bilar/paket_utan_bil.json","r",encoding="utf-8") as f:
-        a = json.load(f)
-    with open("static/bilar/paket_med_bil.json","r",encoding="utf-8") as fa:
-        b = json.load(fa) 
-    
-    paket = (a + b)
-    return render_template("budbilar/paket_lista.html",paket=paket)
