@@ -75,12 +75,25 @@
                 <p class="k">Info</p>
 
                 <div class="statlist">
-                  {% for kk, vv in b.items() %}
                     <div class="statrow">
-                      <strong>{{ kk }}</strong>
-                      <div class="value" style="font-size:18px;">{{ vv }}</div>
+                      <strong>vikt</strong>
+                      <div class="value" style="font-size:18px;">{{ "%.2f"|format(b["vikt"]) }}</div>
                     </div>
-                  {% endfor %}
+                    
+                    <div class="statrow">
+                      <strong>volym</strong>
+                      <div class="value" style="font-size:18px;">{{ "%.2f"|format(b["volym"]) }}</div>
+                    </div>
+                    
+                    <div class="statrow">
+                      <strong>profit</strong>
+                      <div class="value" style="font-size:18px;">{{ b["profit"] }}</div>
+                    </div>
+                    
+                    <div class="statrow">
+                      <strong>antal</strong>
+                      <div class="value" style="font-size:18px;">{{ b["antal"] }}</div>
+                    </div>
                 </div>
               </div>
 
