@@ -14,8 +14,8 @@
   {# summera totals från bilar #}
   {% set ns = namespace(total_profit=0, total_antal=0) %}
   {% for key, b in bilar.items() %}
-    {% set ns.total_profit = ns.total_profit + (b.profit or 0) %}
-    {% set ns.total_antal  = ns.total_antal  + (b.antal  or 0) %}
+    {% set ns.total_profit = ns.total_profit + (b.profit) %}
+    {% set ns.total_antal  = ns.total_antal  + (b.antal) %}
   {% endfor %}
 
   <!-- ÖVERSIKT -->
@@ -25,27 +25,27 @@
     <div class="statlist">
       <div class="statrow">
         <strong>Förtjänst kvar i lager</strong>
-        <div class="value">{{ (maxprofit or 0) - (ns.total_profit or 0) }}</div>
+        <div class="value">{{ (maxprofit) - (ns.total_profit) }}</div>
       </div>
 
       <div class="statrow">
         <strong>Antal paket kvar i lager</strong>
-        <div class="value">{{ (total_antal_paket or 0) - (ns.total_antal or 0) }}</div>
+        <div class="value">{{ (total_antal_paket) - (ns.total_antal) }}</div>
       </div>
 
       <div class="statrow">
         <strong>Straffavgift kvar i lager</strong>
-        <div class="value">{{ (Total_straffavgift or 0) + ((straff or 0) + (ns.total_profit or 0)) }}</div>
+        <div class="value">{{ (Total_straffavgift) + ((straff) + (ns.total_profit)) }}</div>
       </div>
 
       <div class="statrow">
         <strong>Förtjänst i budbilarna med straffavgift</strong>
-        <div class="value">{{ (ns.total_profit or 0) - ((straff or 0) + (ns.total_profit or 0)) }}</div>
+        <div class="value">{{ (ns.total_profit) - ((straff) + (ns.total_profit)) }}</div>
       </div>
 
       <div class="statrow">
         <strong>Antal paket i budbilarna</strong>
-        <div class="value">{{ ns.total_antal or 0 }}</div>
+        <div class="value">{{ ns.total_antal }}</div>
       </div>
     </div>
   </section>
@@ -63,8 +63,8 @@
         <details class="pkg">
           <summary class="pkghead">
             <div class="pkgid">Budbil {{ bil_id }}</div>
-            <div class="pkgtxt">Profit: {{ b.profit or 0 }}</div>
-            <div class="pkgtxt">Antal: {{ b.antal or 0 }} st</div>
+            <div class="pkgtxt">Förtjänst: {{ b.profit }}</div>
+            <div class="pkgtxt">Antal: {{ b.antal }} st</div>
           </summary>
 
           <div class="pkgbody">
@@ -112,9 +112,9 @@
                   {% for p in bil_paket %}
                     <details class="pkg">
                       <summary class="pkghead">
-                        <div class="pkgid">Paket {{ p.get("id", loop.index) }}</div>
-                        <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst", 0) }}</div>
-                        <div class="pkgtxt">Vikt: {{ p.get("vikt", 0) }}</div>
+                        <div class="pkgid">Paket {{ p.get("id") }}</div>
+                        <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst") }}</div>
+                        <div class="pkgtxt">Vikt: {{ p.get("vikt") }}</div>
                       </summary>
 
                       <div class="pkgbody">
@@ -160,9 +160,9 @@
             {% for p in paket_utan_bil %}
               <details class="pkg">
                 <summary class="pkghead">
-                  <div class="pkgid">Paket {{ p.get("id", loop.index) }}</div>
-                  <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst", p.get("profit", 0)) }}</div>
-                  <div class="pkgtxt">Vikt: {{ p.get("vikt", 0) }}</div>
+                  <div class="pkgid">Paket {{ p.get("id") }}</div>
+                  <div class="pkgtxt">Förtjänst: {{ p.get("fortjanst") }}</div>
+                  <div class="pkgtxt">Vikt: {{ p.get("vikt") }}</div>
                 </summary>
 
                 <div class="pkgbody">
