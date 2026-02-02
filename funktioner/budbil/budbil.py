@@ -247,8 +247,8 @@ def package():
             with open("static/bilar/budbilstatus.json", "w", encoding="utf-8") as f:
                 json.dump(bil_dict, f, indent=4)
 
-            with open("static/bilar/straff.json", "w", encoding="utf-8") as f:
-                json.dump({"straff": best.fitness}, f)
+            with open("static/bilar/fitness.json", "w", encoding="utf-8") as f:
+                json.dump({"fitness": best.fitness}, f)
             har_bil = []
             ingen_bil = []
             for i, bil in enumerate(best.chromosome):
