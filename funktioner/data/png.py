@@ -47,3 +47,21 @@ def save_histogram_png(data, stat, namn):
     plt.ylabel("Antal paket")
     plt.savefig(filnamn)
     plt.close()
+
+
+def save_fitness_curve_png(rows):
+    gens = []
+    fits = []
+    for r in rows:
+        gens.append(r["generation"])
+        fits.append(r["fitness"])
+
+    fig, ax = plt.subplots()
+    ax.plot(gens, fits)
+    ax.set_title("Bäst fitness per generation")
+    ax.set_xlabel("Generation")
+    ax.set_ylabel("Fitness")
+    ax.grid(True)
+
+    fig.savefig(f"static/status/fitness_curve.png", dpi=300)
+    plt.close(fig)

@@ -1,6 +1,6 @@
 import random
 import csv
-from ..data.png import save_img
+from ..data.png import save_img,save_fitness_curve_png
 import numpy as np
 import json
 paket_lista = []
@@ -157,6 +157,7 @@ def package():
     MAX_GENERATIONS = 1500
     NO_IMPROVE = 0
     Stop = False
+    utvekling_generationer = []
 
     population = []
 
@@ -176,7 +177,7 @@ def package():
         print(f"Gen{generation} Bästa fitness{population[0].fitness}")
         best = population[0]
         current_best = best.fitness
-
+        utvekling_generationer.append({"generation": generation, "fitness": current_best})
         if generation == 1:
             prev_best = current_best
 
@@ -206,26 +207,7 @@ def package():
             profit_per_bil[bil] += paket["fortjanst"]
             antal_per_bil[bil] += 1
         
-        if show_status == 10:
-            bil_dict = {}
-            print("\n===== DEBUG: BEST SOLUTION =====")
-            for b in range(10):
-                bil_dict[f"{b}"] = {
-                    "vikt": vikt_per_bil[b],
-                    "volym": volym_per_bil[b], 
-                    "profit": profit_per_bil[b],
-                    "antal": antal_per_bil[b]
-                }
-                save_img(vikt_per_bil[b],800,f"vikt_bil_{b}","kg")
-                save_img(volym_per_bil[b],1000,f"volym_bil_{b}","m³")
 
-                print(f"Bil {b}:  paket={antal_per_bil[b]}  vikt={vikt_per_bil[b]:.1f}  volym={volym_per_bil[b]:.1f}  förtjänst={profit_per_bil[b]}")
-            print("Total profit =", sum(profit_per_bil.values()))
-            with open("static/bilar/budbilstatus.json", "w", encoding="utf-8") as f:
-                json.dump(bil_dict, f, indent=4)
-            show_status = 0
-        else:
-            show_status += 1
 
         # Otherwise generate new offsprings for new generation
         new_generation = []
@@ -248,6 +230,23 @@ def package():
 
         generation += 1
         if Stop:
+            save_fitness_curve_png(utvekling_generationer)
+            bil_dict = {}
+            for b in range(10):
+                bil_dict[f"{b}"] = {
+                    "vikt": vikt_per_bil[b],
+                    "volym": volym_per_bil[b], 
+                    "profit": profit_per_bil[b],
+                    "antal": antal_per_bil[b]
+                }
+                save_img(vikt_per_bil[b],800,f"vikt_bil_{b}","kg")
+                save_img(volym_per_bil[b],1000,f"volym_bil_{b}","m³")
+
+                print(f"Bil {b}:  paket={antal_per_bil[b]}  vikt={vikt_per_bil[b]:.1f}  volym={volym_per_bil[b]:.1f}  förtjänst={profit_per_bil[b]}")
+            print("Total profit =", sum(profit_per_bil.values()))
+            with open("static/bilar/budbilstatus.json", "w", encoding="utf-8") as f:
+                json.dump(bil_dict, f, indent=4)
+
             with open("static/bilar/straff.json", "w", encoding="utf-8") as f:
                 json.dump({"straff": best.fitness}, f)
             har_bil = []
