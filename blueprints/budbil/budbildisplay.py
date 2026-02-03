@@ -1,9 +1,9 @@
-from flask import render_template, Blueprint,request,redirect,url_for
+from flask import render_template, Blueprint,redirect,url_for
 from threading import Thread
 from collections import defaultdict
 import json
 from funktioner.budbil.paket_json import analysera_paket
-from funktioner.budbil.budbil import maxprofit,maxvikt,maxvolym,package,total_antal_paket, Total_straffavgift
+from funktioner.budbil.budbil import maxfortjanst,maxvikt,maxvolym,package,total_antal_paket, Total_straffavgift
   
 budbil_bp = Blueprint("budbil_bp", __name__)
 
@@ -11,7 +11,7 @@ budbil_bp = Blueprint("budbil_bp", __name__)
 def budbil():
     return render_template(
         "index.html",
-        maxprofit=maxprofit,
+        maxfortjanst=maxfortjanst,
         maxvikt=maxvikt,
         maxvolym=maxvolym,  
     )
@@ -36,7 +36,7 @@ def budbilcalc():
         "budbilar/budbilcalc.html", 
         bilar=bilar,
         total_antal_paket=total_antal_paket,
-        maxprofit=maxprofit,
+        maxfortjanst=maxfortjanst,
         fitness=fitness,
         Total_straffavgift=Total_straffavgift,
         paket_utan_bil=paket_utan_bil,

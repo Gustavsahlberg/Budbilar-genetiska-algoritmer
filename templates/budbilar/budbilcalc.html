@@ -30,7 +30,7 @@
     <div class="statlist">
       <div class="statrow">
         <strong>Förtjänst kvar i lager</strong>
-        <div class="value">{{ (maxprofit) - (ns.total_profit) }}</div>
+        <div class="value">{{ (maxfortjanst) - (ns.total_profit) }}</div>
       </div>
 
       <div class="statrow">
@@ -40,12 +40,12 @@
 
       <div class="statrow">
         <strong>Straffavgift kvar i lager</strong>
-        <div class="value">{{ (Total_straffavgift) + ((straff) + (ns.total_profit)) }}</div>
+        <div class="value">{{ (Total_straffavgift) + ((fitness) + (ns.total_profit)) }}</div>
       </div>
 
       <div class="statrow">
         <strong>Förtjänst i budbilarna med straffavgift</strong>
-        <div class="value">{{ (ns.total_profit) - ((straff) + (ns.total_profit)) }}</div>
+        <div class="value">{{ (ns.total_profit) - ((fitness) + (ns.total_profit)) }}</div>
       </div>
 
       <div class="statrow">

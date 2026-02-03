@@ -13,7 +13,6 @@ GENES = [-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
 with open("testdata1.csv") as f:
     data = csv.reader(f)
     next(data)  
-    Total_straffavgift = 0
     for row in data:
         paket_lista.append({
             "id": int(row[0]),
@@ -22,18 +21,22 @@ with open("testdata1.csv") as f:
             "deadline": int(row[3]),
             "volym": float(row[4])
         })
-        if int(row[3]) < 0:
-            x = int(row[3])
-            Total_straffavgift = Total_straffavgift - x * x
-    total_antal_paket = len(paket_lista)
-    maxprofit = sum(p["fortjanst"] for p in paket_lista)
-    maxvikt = sum(p["vikt"] for p in paket_lista)
-    maxvolym = sum(p["volym"] for p in paket_lista)
-    print(f"Max profit är {maxprofit}")
-    print(f"Max vikt är {maxvikt}")
-    print(f"Max volym är {maxvolym}")
-    print(f"Total antal paket{total_antal_paket}")
-    print(f"total straff avgift {Total_straffavgift  }")
+
+# efter att paket_lista är klar
+vikt = np.array([p["vikt"] for p in paket_lista], dtype=np.float64)
+volym = np.array([p["volym"] for p in paket_lista], dtype=np.float64)
+fortjanst = np.array([p["fortjanst"] for p in paket_lista], dtype=np.int64)
+deadline = np.array([p["deadline"] for p in paket_lista], dtype=np.int64)
+
+deadline_straff = np.where(deadline < 0, (-deadline) ** 2, 0).astype(np.int64)
+
+Total_straffavgift = -deadline_straff.sum()
+total_antal_paket = len(paket_lista)
+maxfortjanst = int(fortjanst.sum())
+maxvikt = float(vikt.sum())
+maxvolym = float(volym.sum())
+
+
 class Individual:
     def __init__(self, chromosome):
         self.chromosome = chromosome
@@ -151,7 +154,6 @@ class Individual:
 # Driver code
 def package():  
     global POPULATION_SIZE
-    show_status = 0
     #current generation
     generation = 1
     MAX_GENERATIONS = 1500
@@ -243,7 +245,7 @@ def package():
                 save_img(volym_per_bil[b],1000,f"volym_bil_{b}","m³")
 
                 print(f"Bil {b}:  paket={antal_per_bil[b]}  vikt={vikt_per_bil[b]:.1f}  volym={volym_per_bil[b]:.1f}  förtjänst={profit_per_bil[b]}")
-            print("Total profit =", sum(profit_per_bil.values()))
+            print("Total förtjänst med straff =", current_best)
             with open("static/bilar/budbilstatus.json", "w", encoding="utf-8") as f:
                 json.dump(bil_dict, f, indent=4)
 
