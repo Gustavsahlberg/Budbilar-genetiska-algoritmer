@@ -23,12 +23,12 @@ with open("testdata1.csv") as f:
         })
 
 # efter att paket_lista är klar
-vikt = np.array([p["vikt"] for p in paket_lista], dtype=np.float64)
-volym = np.array([p["volym"] for p in paket_lista], dtype=np.float64)
-fortjanst = np.array([p["fortjanst"] for p in paket_lista], dtype=np.int64)
-deadline = np.array([p["deadline"] for p in paket_lista], dtype=np.int64)
+vikt = np.array([p["vikt"] for p in paket_lista])
+volym = np.array([p["volym"] for p in paket_lista])
+fortjanst = np.array([p["fortjanst"] for p in paket_lista])
+deadline = np.array([p["deadline"] for p in paket_lista])
 
-deadline_straff = np.where(deadline < 0, (-deadline) ** 2, 0).astype(np.int64)
+deadline_straff = np.where(deadline < 0, (-deadline) ** 2, 0)
 
 Total_straffavgift = -deadline_straff.sum()
 total_antal_paket = len(paket_lista)
