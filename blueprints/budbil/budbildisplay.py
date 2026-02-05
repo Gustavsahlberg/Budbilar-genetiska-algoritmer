@@ -22,8 +22,11 @@ def budbilcalc():
     with open("static/bilar/budbilstatus.json", encoding="utf-8") as f:
         bilar = json.load(f) 
     with open("static/bilar/fitness.json", encoding="utf-8") as s:
-        fitness = json.load(s) 
-        fitness = fitness["fitness"]
+        fitness_data = json.load(s) 
+    
+    fitness = fitness_data["fitness"]
+    straff_kvar_lager = fitness_data.get("straff_lager", 0)
+
     with open("static/bilar/paket_utan_bil.json","r",encoding="utf-8") as f:
         paket_utan_bil = json.load(f)
     with open("static/bilar/paket_med_bil.json","r",encoding="utf-8") as fa:
@@ -41,6 +44,7 @@ def budbilcalc():
         Total_straffavgift=Total_straffavgift,
         paket_utan_bil=paket_utan_bil,
         paket_med_bil=paket_med_bil,
+        straff_kvar_lager=straff_kvar_lager
         )
 
 
