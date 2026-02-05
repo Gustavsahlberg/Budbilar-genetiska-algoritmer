@@ -6,11 +6,14 @@ import json
 paket_lista = []
 
 
-POPULATION_SIZE = 1000 #mycket bättre resultat med flera men också mera krävande kom ihåg till raport !!!!!!!!!!!!!!!!!!!!!!!!!!
+POPULATION_SIZE = 1000 
+
+#sätt stopkriterium
+STOP_K = 25
 
 GENES = [-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
-with open("testdata1.csv") as f:
+with open("TestData1.csv") as f:
     data = csv.reader(f)
     next(data)  
     for row in data:
@@ -101,48 +104,23 @@ class Individual:
         characters in string which differ from target
         string.
         '''
-
-
-        vikt_per_bil = {i: 0.0 for i in range(10)}
-        volym_per_bil = {i: 0.0 for i in range(10)}
-        förtjänst_per_bil = {i: 0    for i in range(10)}
-        straffavgift_i_bilarna = 0
-
-        for i, bil in enumerate(self.chromosome):
-            # i = index i kromosomen = index i paket_lista
-            # bil = -1 eller 0–9
-            paket = paket_lista[i]
-            if bil < 0:
-                continue
-            else:
-                vikt_per_bil[bil] += paket["vikt"]
-                volym_per_bil[bil] += paket["volym"]
-
-                profit = paket["fortjanst"]
-                
-                if paket["deadline"] < 0:
-                    x = -paket["deadline"]
-                    profit = profit - x * x
-                    straffavgift_i_bilarna = straffavgift_i_bilarna - x * x
-                förtjänst_per_bil[bil] += profit
-        
-            
-
-
-        over_weight = 0.0
-        over_volume = 0.0
-
-        for b in range(10):
-            if vikt_per_bil[b] > 800.0:
-                over_weight += (vikt_per_bil[b] - 800.0)
-            if volym_per_bil[b] > 1000.0:
-                over_volume += (volym_per_bil[b] - 1000.0)
-
-        total_profit = sum(förtjänst_per_bil.values())
-        capacity_penalty = 1_000_000 * (over_weight + over_volume)
+        chrom = np.asarray(self.chromosome)
+        i_bil = chrom >= 0
+        bilar = chrom[i_bil]
 
         
-        fitness = -total_profit + capacity_penalty
+        vikt_sum = np.bincount(bilar, weights=vikt[i_bil])
+        volym_sum = np.bincount(bilar, weights=volym[i_bil])
+        
+
+        profit_eff = fortjanst - deadline_straff
+        profit_sum = np.bincount(bilar, weights=profit_eff[i_bil])
+        
+        over_weight = np.maximum(0, vikt_sum - 800.0).sum()
+        over_volume = np.maximum(0, volym_sum - 1000.0).sum()
+        
+        total_profit = profit_sum.sum()
+        fitness = -total_profit + 1_000_000 * (over_weight + over_volume)
 
 
 
@@ -154,6 +132,7 @@ class Individual:
 # Driver code
 def package():  
     global POPULATION_SIZE
+    global STOP_K
     #current generation
     generation = 1
     MAX_GENERATIONS = 1500
@@ -191,10 +170,11 @@ def package():
             NO_IMPROVE += 1
             print(f"No improve for {NO_IMPROVE} generations")
 
-            if NO_IMPROVE >= 25:
+            if NO_IMPROVE >= STOP_K:
                 print("Stopping early (no improvement).")
                 Stop = True
-
+        if generation == MAX_GENERATIONS:
+            Stop = True
         vikt_per_bil = {i: 0.0 for i in range(10)}
         volym_per_bil = {i: 0.0 for i in range(10)}
         profit_per_bil = {i: 0 for i in range(10)}
@@ -233,6 +213,13 @@ def package():
         generation += 1
         if Stop:
             save_fitness_curve_png(utvekling_generationer)
+            chrom = np.asarray(best.chromosome)
+            i_bil = chrom >= 0
+            i_lager = (chrom == -1)
+
+            straff_lager = deadline_straff[i_lager].sum()
+            straff_bilar = deadline_straff[i_bil].sum()
+
             bil_dict = {}
             for b in range(10):
                 bil_dict[f"{b}"] = {
@@ -250,7 +237,12 @@ def package():
                 json.dump(bil_dict, f, indent=4)
 
             with open("static/bilar/fitness.json", "w", encoding="utf-8") as f:
-                json.dump({"fitness": best.fitness}, f)
+                json.dump({
+                    "fitness": best.fitness, 
+                    "straff_lager": float(straff_lager),
+                    "straff_bilar": float(straff_bilar)
+                },
+                f)
             har_bil = []
             ingen_bil = []
             for i, bil in enumerate(best.chromosome):
