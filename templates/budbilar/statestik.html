@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Paketstatistik{% endblock %}
+
+{% block sidebar %}
+  <a class="btn" href="{{ '/' }}">Tillbaka</a>
+  <a class="btn primary" href="/billastning">Planering</a>
+{% endblock %}
+
+{% block main %}
+  <section class="panel">
+    <p class="k">Paketstatistik</p>
+    <p class="muted">Jämförelse mellan paket utan bil och paket som är pakad i en bil.</p>
+  </section>
+
+  <section class="twocol">
+    <section class="panel">
+      <p class="k">{{ utan.name }}</p>
+
+      <div class="statlist">
+        <strong>Utan bil</strong>
+        <div class="statrow">
+          <strong>Vikt medel</strong>
+          <span class="value">{{ "%.2f"|format(utan.medel_vikt) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Vikt varians</strong>
+          <span class="value">{{ "%.2f"|format(utan.varians_vikt) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Vikt std</strong>
+          <span class="value">{{ "%.2f"|format(utan.std_vikt) }}</span>
+        </div>
+
+        <div class="statrow">
+          <strong>Förtjänst medel</strong>
+          <span class="value">{{ "%.2f"|format(utan.medel_fortjanst) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Förtjänst varians</strong>
+          <span class="value">{{ "%.2f"|format(utan.varians_fortjanst) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Förtjänst std</strong>
+          <span class="value">{{ "%.2f"|format(utan.std_fortjanst) }}</span>
+        </div>
+      </div>
+
+      <div class="imgstack">
+        <img class="img" src="{{ url_for('static', filename='status/hist_vikt_Utan bil.png') }}" alt="Histogram vikt utan bil" loading="lazy">
+        <img class="img" src="{{ url_for('static', filename='status/hist_fortjanst_Utan bil.png') }}" alt="Histogram förtjänst utan bil" loading="lazy">
+      </div>
+    </section>
+
+    <section class="panel">
+      <p class="k">{{ med.name }}</p>
+
+      <div class="statlist">
+        <strong>Med bil</strong>
+        <div class="statrow">
+          <strong>Vikt medel</strong>
+          <span class="value">{{ "%.2f"|format(med.medel_vikt) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Vikt varians</strong>
+          <span class="value">{{ "%.2f"|format(med.varians_vikt) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Vikt std</strong>
+          <span class="value">{{ "%.2f"|format(med.std_vikt) }}</span>
+        </div>
+
+        <div class="statrow">
+          <strong>Förtjänst medel</strong>
+          <span class="value">{{ "%.2f"|format(med.medel_fortjanst) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Förtjänst varians</strong>
+          <span class="value">{{ "%.2f"|format(med.varians_fortjanst) }}</span>
+        </div>
+        <div class="statrow">
+          <strong>Förtjänst std</strong>
+          <span class="value">{{ "%.2f"|format(med.std_fortjanst) }}</span>
+        </div>
+      </div>
+
+      <div class="imgstack">
+        <img class="img" src="{{ url_for('static', filename='status/hist_vikt_Med bil.png') }}" alt="Histogram vikt med bil" loading="lazy">
+        <img class="img" src="{{ url_for('static', filename='status/hist_fortjanst_Med bil.png') }}" alt="Histogram förtjänst med bil" loading="lazy">
+      </div>
+    </section>
+  </section>
+{% endblock %}

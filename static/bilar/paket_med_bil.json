@@ -1,0 +1,8690 @@
+[
+    {
+        "id": 2241323168,
+        "bil": 0,
+        "vikt": 8.1,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 14.4
+    },
+    {
+        "id": 2241323230,
+        "bil": 4,
+        "vikt": 3.9,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 17.2
+    },
+    {
+        "id": 2241323239,
+        "bil": 3,
+        "vikt": 2.3,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 12.0
+    },
+    {
+        "id": 2241323247,
+        "bil": 0,
+        "vikt": 6.0,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 1.9
+    },
+    {
+        "id": 2241323269,
+        "bil": 5,
+        "vikt": 0.6,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 14.3
+    },
+    {
+        "id": 2241323339,
+        "bil": 2,
+        "vikt": 1.1,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 4.1
+    },
+    {
+        "id": 2241323340,
+        "bil": 1,
+        "vikt": 2.4,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 15.0
+    },
+    {
+        "id": 2241323527,
+        "bil": 3,
+        "vikt": 1.9,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 16.2
+    },
+    {
+        "id": 2241323558,
+        "bil": 8,
+        "vikt": 7.6,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 13.7
+    },
+    {
+        "id": 2241323613,
+        "bil": 1,
+        "vikt": 3.3,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 17.2
+    },
+    {
+        "id": 2241323668,
+        "bil": 8,
+        "vikt": 10.9,
+        "fortjanst": 2,
+        "deadline": 0,
+        "volym": 8.8
+    },
+    {
+        "id": 2241323679,
+        "bil": 0,
+        "vikt": 6.8,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 14.2
+    },
+    {
+        "id": 2241323693,
+        "bil": 3,
+        "vikt": 4.6,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 10.3
+    },
+    {
+        "id": 2241323715,
+        "bil": 5,
+        "vikt": 4.5,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 3.0
+    },
+    {
+        "id": 2241323753,
+        "bil": 3,
+        "vikt": 6.2,
+        "fortjanst": 4,
+        "deadline": 6,
+        "volym": 10.7
+    },
+    {
+        "id": 2241323781,
+        "bil": 9,
+        "vikt": 10.7,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 11.0
+    },
+    {
+        "id": 2241323782,
+        "bil": 2,
+        "vikt": 6.0,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 8.7
+    },
+    {
+        "id": 2241323820,
+        "bil": 5,
+        "vikt": 11.4,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 11.1
+    },
+    {
+        "id": 2241323845,
+        "bil": 8,
+        "vikt": 1.6,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 16.8
+    },
+    {
+        "id": 2241323857,
+        "bil": 0,
+        "vikt": 5.3,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 2.8
+    },
+    {
+        "id": 2241323897,
+        "bil": 9,
+        "vikt": 9.7,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 14.2
+    },
+    {
+        "id": 2241323917,
+        "bil": 8,
+        "vikt": 9.4,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 3.7
+    },
+    {
+        "id": 2241323956,
+        "bil": 4,
+        "vikt": 9.2,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 2.2
+    },
+    {
+        "id": 2241323997,
+        "bil": 0,
+        "vikt": 4.6,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 1.5
+    },
+    {
+        "id": 2241324009,
+        "bil": 1,
+        "vikt": 6.3,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 16.3
+    },
+    {
+        "id": 2241324055,
+        "bil": 2,
+        "vikt": 11.0,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 5.6
+    },
+    {
+        "id": 2241324094,
+        "bil": 7,
+        "vikt": 3.7,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 19.1
+    },
+    {
+        "id": 2241324144,
+        "bil": 0,
+        "vikt": 9.0,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 6.4
+    },
+    {
+        "id": 2241324159,
+        "bil": 1,
+        "vikt": 10.1,
+        "fortjanst": 4,
+        "deadline": -2,
+        "volym": 14.9
+    },
+    {
+        "id": 2241324193,
+        "bil": 1,
+        "vikt": 9.8,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 2.8
+    },
+    {
+        "id": 2241324275,
+        "bil": 7,
+        "vikt": 2.9,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 8.1
+    },
+    {
+        "id": 2241324289,
+        "bil": 7,
+        "vikt": 4.6,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 0.7
+    },
+    {
+        "id": 2241324291,
+        "bil": 9,
+        "vikt": 4.5,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 3.3
+    },
+    {
+        "id": 2241324362,
+        "bil": 7,
+        "vikt": 11.6,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 10.6
+    },
+    {
+        "id": 2241324399,
+        "bil": 3,
+        "vikt": 7.4,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 11.3
+    },
+    {
+        "id": 2241324479,
+        "bil": 9,
+        "vikt": 0.3,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 7.7
+    },
+    {
+        "id": 2241324490,
+        "bil": 3,
+        "vikt": 10.6,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 1.8
+    },
+    {
+        "id": 2241324531,
+        "bil": 1,
+        "vikt": 9.0,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 3.5
+    },
+    {
+        "id": 2241324557,
+        "bil": 3,
+        "vikt": 9.6,
+        "fortjanst": 2,
+        "deadline": -2,
+        "volym": 12.8
+    },
+    {
+        "id": 2241324594,
+        "bil": 1,
+        "vikt": 5.4,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 3.7
+    },
+    {
+        "id": 2241324657,
+        "bil": 7,
+        "vikt": 8.7,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 18.1
+    },
+    {
+        "id": 2241324676,
+        "bil": 1,
+        "vikt": 5.7,
+        "fortjanst": 3,
+        "deadline": 3,
+        "volym": 1.9
+    },
+    {
+        "id": 2241324697,
+        "bil": 5,
+        "vikt": 3.5,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 14.4
+    },
+    {
+        "id": 2241324757,
+        "bil": 6,
+        "vikt": 3.2,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 16.4
+    },
+    {
+        "id": 2241324763,
+        "bil": 5,
+        "vikt": 5.6,
+        "fortjanst": 5,
+        "deadline": -2,
+        "volym": 14.1
+    },
+    {
+        "id": 2241324794,
+        "bil": 9,
+        "vikt": 0.9,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 4.4
+    },
+    {
+        "id": 2241324820,
+        "bil": 2,
+        "vikt": 7.7,
+        "fortjanst": 2,
+        "deadline": -1,
+        "volym": 11.9
+    },
+    {
+        "id": 2241324826,
+        "bil": 8,
+        "vikt": 1.5,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 1.5
+    },
+    {
+        "id": 2241324861,
+        "bil": 7,
+        "vikt": 10.0,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 3.6
+    },
+    {
+        "id": 2241324866,
+        "bil": 2,
+        "vikt": 0.9,
+        "fortjanst": 1,
+        "deadline": 5,
+        "volym": 13.6
+    },
+    {
+        "id": 2241324877,
+        "bil": 5,
+        "vikt": 8.0,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 4.2
+    },
+    {
+        "id": 2241324929,
+        "bil": 2,
+        "vikt": 5.4,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 9.8
+    },
+    {
+        "id": 2241324972,
+        "bil": 9,
+        "vikt": 11.7,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 2.5
+    },
+    {
+        "id": 2241325001,
+        "bil": 0,
+        "vikt": 8.4,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 17.8
+    },
+    {
+        "id": 2241325046,
+        "bil": 3,
+        "vikt": 8.1,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 5.4
+    },
+    {
+        "id": 2241325063,
+        "bil": 0,
+        "vikt": 1.3,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 7.5
+    },
+    {
+        "id": 2241325140,
+        "bil": 9,
+        "vikt": 6.7,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 8.2
+    },
+    {
+        "id": 2241325182,
+        "bil": 4,
+        "vikt": 0.9,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 7.0
+    },
+    {
+        "id": 2241325266,
+        "bil": 1,
+        "vikt": 5.4,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 17.0
+    },
+    {
+        "id": 2241325273,
+        "bil": 3,
+        "vikt": 5.6,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 14.6
+    },
+    {
+        "id": 2241325333,
+        "bil": 8,
+        "vikt": 1.2,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 6.2
+    },
+    {
+        "id": 2241325351,
+        "bil": 3,
+        "vikt": 11.7,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 14.3
+    },
+    {
+        "id": 2241325383,
+        "bil": 7,
+        "vikt": 11.5,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 12.0
+    },
+    {
+        "id": 2241325452,
+        "bil": 1,
+        "vikt": 0.1,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 15.5
+    },
+    {
+        "id": 2241325462,
+        "bil": 5,
+        "vikt": 8.3,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 11.1
+    },
+    {
+        "id": 2241325463,
+        "bil": 6,
+        "vikt": 2.3,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 2.5
+    },
+    {
+        "id": 2241325480,
+        "bil": 1,
+        "vikt": 3.3,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 13.7
+    },
+    {
+        "id": 2241325507,
+        "bil": 9,
+        "vikt": 5.6,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 4.5
+    },
+    {
+        "id": 2241325536,
+        "bil": 3,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 6.2
+    },
+    {
+        "id": 2241325551,
+        "bil": 9,
+        "vikt": 10.8,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 8.5
+    },
+    {
+        "id": 2241325552,
+        "bil": 0,
+        "vikt": 6.8,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 4.9
+    },
+    {
+        "id": 2241325636,
+        "bil": 1,
+        "vikt": 5.8,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 3.8
+    },
+    {
+        "id": 2241325666,
+        "bil": 2,
+        "vikt": 7.0,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 5.6
+    },
+    {
+        "id": 2241325727,
+        "bil": 7,
+        "vikt": 8.8,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 4.9
+    },
+    {
+        "id": 2241325746,
+        "bil": 9,
+        "vikt": 5.5,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 17.0
+    },
+    {
+        "id": 2241325760,
+        "bil": 7,
+        "vikt": 5.5,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 3.2
+    },
+    {
+        "id": 2241325769,
+        "bil": 2,
+        "vikt": 3.0,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 18.1
+    },
+    {
+        "id": 2241325780,
+        "bil": 7,
+        "vikt": 10.7,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 8.1
+    },
+    {
+        "id": 2241325832,
+        "bil": 3,
+        "vikt": 0.4,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 17.5
+    },
+    {
+        "id": 2241325869,
+        "bil": 7,
+        "vikt": 4.2,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 10.2
+    },
+    {
+        "id": 2241325883,
+        "bil": 5,
+        "vikt": 2.3,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 5.8
+    },
+    {
+        "id": 2241325885,
+        "bil": 1,
+        "vikt": 11.1,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 4.0
+    },
+    {
+        "id": 2241325945,
+        "bil": 2,
+        "vikt": 6.5,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 9.5
+    },
+    {
+        "id": 2241325963,
+        "bil": 6,
+        "vikt": 7.0,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 1.5
+    },
+    {
+        "id": 2241325987,
+        "bil": 3,
+        "vikt": 0.7,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 11.4
+    },
+    {
+        "id": 2241325990,
+        "bil": 3,
+        "vikt": 3.4,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 13.7
+    },
+    {
+        "id": 2241326003,
+        "bil": 5,
+        "vikt": 4.4,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 15.5
+    },
+    {
+        "id": 2241326019,
+        "bil": 3,
+        "vikt": 0.3,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 1.2
+    },
+    {
+        "id": 2241326024,
+        "bil": 7,
+        "vikt": 9.2,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 1.8
+    },
+    {
+        "id": 2241326031,
+        "bil": 7,
+        "vikt": 2.8,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 14.5
+    },
+    {
+        "id": 2241326044,
+        "bil": 8,
+        "vikt": 1.1,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 2.2
+    },
+    {
+        "id": 2241326048,
+        "bil": 6,
+        "vikt": 8.2,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 5.9
+    },
+    {
+        "id": 2241326073,
+        "bil": 3,
+        "vikt": 5.9,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 17.4
+    },
+    {
+        "id": 2241326124,
+        "bil": 2,
+        "vikt": 5.4,
+        "fortjanst": 2,
+        "deadline": -1,
+        "volym": 7.4
+    },
+    {
+        "id": 2241326136,
+        "bil": 1,
+        "vikt": 0.8,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 6.6
+    },
+    {
+        "id": 2241326160,
+        "bil": 9,
+        "vikt": 8.9,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 8.3
+    },
+    {
+        "id": 2241326165,
+        "bil": 6,
+        "vikt": 10.6,
+        "fortjanst": 4,
+        "deadline": 0,
+        "volym": 9.4
+    },
+    {
+        "id": 2241326202,
+        "bil": 5,
+        "vikt": 10.4,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 14.4
+    },
+    {
+        "id": 2241326231,
+        "bil": 2,
+        "vikt": 0.6,
+        "fortjanst": 4,
+        "deadline": 6,
+        "volym": 9.5
+    },
+    {
+        "id": 2241326251,
+        "bil": 9,
+        "vikt": 4.0,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 13.2
+    },
+    {
+        "id": 2241326265,
+        "bil": 4,
+        "vikt": 10.3,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 5.7
+    },
+    {
+        "id": 2241326297,
+        "bil": 4,
+        "vikt": 0.7,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 12.9
+    },
+    {
+        "id": 2241326304,
+        "bil": 9,
+        "vikt": 9.6,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 6.7
+    },
+    {
+        "id": 2241326377,
+        "bil": 9,
+        "vikt": 6.7,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 13.3
+    },
+    {
+        "id": 2241326430,
+        "bil": 7,
+        "vikt": 4.0,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 9.8
+    },
+    {
+        "id": 2241326436,
+        "bil": 3,
+        "vikt": 5.1,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 9.3
+    },
+    {
+        "id": 2241326459,
+        "bil": 1,
+        "vikt": 4.7,
+        "fortjanst": 4,
+        "deadline": -2,
+        "volym": 12.9
+    },
+    {
+        "id": 2241326574,
+        "bil": 4,
+        "vikt": 7.3,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 14.7
+    },
+    {
+        "id": 2241326639,
+        "bil": 7,
+        "vikt": 1.2,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 7.4
+    },
+    {
+        "id": 2241326652,
+        "bil": 5,
+        "vikt": 9.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 10.0
+    },
+    {
+        "id": 2241326710,
+        "bil": 4,
+        "vikt": 3.9,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 5.2
+    },
+    {
+        "id": 2241326722,
+        "bil": 9,
+        "vikt": 12.0,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 4.8
+    },
+    {
+        "id": 2241326809,
+        "bil": 0,
+        "vikt": 10.6,
+        "fortjanst": 3,
+        "deadline": -1,
+        "volym": 15.0
+    },
+    {
+        "id": 2241326862,
+        "bil": 7,
+        "vikt": 6.9,
+        "fortjanst": 2,
+        "deadline": 4,
+        "volym": 6.3
+    },
+    {
+        "id": 2241326880,
+        "bil": 8,
+        "vikt": 8.7,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 0.6
+    },
+    {
+        "id": 2241326894,
+        "bil": 6,
+        "vikt": 5.9,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 9.8
+    },
+    {
+        "id": 2241326905,
+        "bil": 5,
+        "vikt": 11.4,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 3.7
+    },
+    {
+        "id": 2241326954,
+        "bil": 9,
+        "vikt": 11.4,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 3.3
+    },
+    {
+        "id": 2241326980,
+        "bil": 6,
+        "vikt": 3.4,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 8.5
+    },
+    {
+        "id": 2241326988,
+        "bil": 9,
+        "vikt": 0.6,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 9.7
+    },
+    {
+        "id": 2241326996,
+        "bil": 0,
+        "vikt": 3.6,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 9.3
+    },
+    {
+        "id": 2241327074,
+        "bil": 4,
+        "vikt": 11.4,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 18.3
+    },
+    {
+        "id": 2241327084,
+        "bil": 9,
+        "vikt": 2.9,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 0.9
+    },
+    {
+        "id": 2241327108,
+        "bil": 3,
+        "vikt": 1.6,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 1.8
+    },
+    {
+        "id": 2241327113,
+        "bil": 8,
+        "vikt": 5.9,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 13.1
+    },
+    {
+        "id": 2241327200,
+        "bil": 3,
+        "vikt": 10.1,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 13.1
+    },
+    {
+        "id": 2241327228,
+        "bil": 6,
+        "vikt": 10.1,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 6.1
+    },
+    {
+        "id": 2241327243,
+        "bil": 8,
+        "vikt": 6.0,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 11.0
+    },
+    {
+        "id": 2241327247,
+        "bil": 8,
+        "vikt": 3.4,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 13.6
+    },
+    {
+        "id": 2241327278,
+        "bil": 5,
+        "vikt": 3.5,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 10.1
+    },
+    {
+        "id": 2241327299,
+        "bil": 6,
+        "vikt": 11.2,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 4.0
+    },
+    {
+        "id": 2241327329,
+        "bil": 7,
+        "vikt": 8.8,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 11.9
+    },
+    {
+        "id": 2241327432,
+        "bil": 6,
+        "vikt": 2.2,
+        "fortjanst": 2,
+        "deadline": 5,
+        "volym": 3.5
+    },
+    {
+        "id": 2241327437,
+        "bil": 4,
+        "vikt": 6.3,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 14.8
+    },
+    {
+        "id": 2241327444,
+        "bil": 1,
+        "vikt": 1.1,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 6.3
+    },
+    {
+        "id": 2241327448,
+        "bil": 6,
+        "vikt": 7.8,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 7.9
+    },
+    {
+        "id": 2241327485,
+        "bil": 8,
+        "vikt": 2.4,
+        "fortjanst": 1,
+        "deadline": 5,
+        "volym": 16.6
+    },
+    {
+        "id": 2241327511,
+        "bil": 1,
+        "vikt": 10.6,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 8.0
+    },
+    {
+        "id": 2241327512,
+        "bil": 0,
+        "vikt": 11.1,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 9.2
+    },
+    {
+        "id": 2241327553,
+        "bil": 2,
+        "vikt": 0.4,
+        "fortjanst": 1,
+        "deadline": 2,
+        "volym": 4.3
+    },
+    {
+        "id": 2241327634,
+        "bil": 7,
+        "vikt": 0.2,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 5.0
+    },
+    {
+        "id": 2241327645,
+        "bil": 5,
+        "vikt": 4.4,
+        "fortjanst": 9,
+        "deadline": -3,
+        "volym": 6.5
+    },
+    {
+        "id": 2241327725,
+        "bil": 1,
+        "vikt": 6.0,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 7.2
+    },
+    {
+        "id": 2241327755,
+        "bil": 7,
+        "vikt": 11.5,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 2.9
+    },
+    {
+        "id": 2241327765,
+        "bil": 1,
+        "vikt": 3.0,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 10.9
+    },
+    {
+        "id": 2241327786,
+        "bil": 7,
+        "vikt": 10.1,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 2.8
+    },
+    {
+        "id": 2241327810,
+        "bil": 9,
+        "vikt": 3.3,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 17.1
+    },
+    {
+        "id": 2241327849,
+        "bil": 7,
+        "vikt": 0.7,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 7.7
+    },
+    {
+        "id": 2241327869,
+        "bil": 8,
+        "vikt": 8.3,
+        "fortjanst": 9,
+        "deadline": -3,
+        "volym": 13.1
+    },
+    {
+        "id": 2241327898,
+        "bil": 6,
+        "vikt": 5.5,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 3.3
+    },
+    {
+        "id": 2241327922,
+        "bil": 1,
+        "vikt": 3.4,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 8.3
+    },
+    {
+        "id": 2241327927,
+        "bil": 6,
+        "vikt": 7.0,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 10.3
+    },
+    {
+        "id": 2241327966,
+        "bil": 3,
+        "vikt": 7.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 19.1
+    },
+    {
+        "id": 2241328019,
+        "bil": 7,
+        "vikt": 2.8,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 10.7
+    },
+    {
+        "id": 2241328038,
+        "bil": 6,
+        "vikt": 9.0,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 2.8
+    },
+    {
+        "id": 2241328067,
+        "bil": 8,
+        "vikt": 4.1,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 17.1
+    },
+    {
+        "id": 2241328142,
+        "bil": 3,
+        "vikt": 6.7,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 15.5
+    },
+    {
+        "id": 2241328160,
+        "bil": 6,
+        "vikt": 6.7,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 13.9
+    },
+    {
+        "id": 2241328191,
+        "bil": 2,
+        "vikt": 10.5,
+        "fortjanst": 1,
+        "deadline": -1,
+        "volym": 8.0
+    },
+    {
+        "id": 2241328266,
+        "bil": 4,
+        "vikt": 1.3,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 4.8
+    },
+    {
+        "id": 2241328290,
+        "bil": 9,
+        "vikt": 9.5,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 5.8
+    },
+    {
+        "id": 2241328292,
+        "bil": 3,
+        "vikt": 7.7,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 10.6
+    },
+    {
+        "id": 2241328324,
+        "bil": 8,
+        "vikt": 11.0,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 7.4
+    },
+    {
+        "id": 2241328348,
+        "bil": 0,
+        "vikt": 3.2,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 5.1
+    },
+    {
+        "id": 2241328415,
+        "bil": 6,
+        "vikt": 4.2,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 13.4
+    },
+    {
+        "id": 2241328427,
+        "bil": 7,
+        "vikt": 2.4,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 4.9
+    },
+    {
+        "id": 2241328441,
+        "bil": 2,
+        "vikt": 11.8,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 5.1
+    },
+    {
+        "id": 2241328446,
+        "bil": 6,
+        "vikt": 2.6,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 13.7
+    },
+    {
+        "id": 2241328450,
+        "bil": 7,
+        "vikt": 5.0,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 14.3
+    },
+    {
+        "id": 2241328532,
+        "bil": 2,
+        "vikt": 11.2,
+        "fortjanst": 1,
+        "deadline": 2,
+        "volym": 12.5
+    },
+    {
+        "id": 2241328569,
+        "bil": 1,
+        "vikt": 9.1,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 8.2
+    },
+    {
+        "id": 2241328579,
+        "bil": 1,
+        "vikt": 1.8,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 2.8
+    },
+    {
+        "id": 2241328612,
+        "bil": 4,
+        "vikt": 2.6,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 3.8
+    },
+    {
+        "id": 2241328658,
+        "bil": 9,
+        "vikt": 0.6,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 13.9
+    },
+    {
+        "id": 2241328675,
+        "bil": 6,
+        "vikt": 10.4,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 2.2
+    },
+    {
+        "id": 2241328681,
+        "bil": 5,
+        "vikt": 5.6,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 10.8
+    },
+    {
+        "id": 2241328694,
+        "bil": 7,
+        "vikt": 1.4,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 16.4
+    },
+    {
+        "id": 2241328755,
+        "bil": 1,
+        "vikt": 4.1,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 15.0
+    },
+    {
+        "id": 2241328780,
+        "bil": 2,
+        "vikt": 9.8,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 3.2
+    },
+    {
+        "id": 2241328790,
+        "bil": 9,
+        "vikt": 2.3,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 0.9
+    },
+    {
+        "id": 2241328836,
+        "bil": 4,
+        "vikt": 6.2,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 18.2
+    },
+    {
+        "id": 2241328848,
+        "bil": 5,
+        "vikt": 11.7,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 6.7
+    },
+    {
+        "id": 2241328864,
+        "bil": 9,
+        "vikt": 5.7,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 1.7
+    },
+    {
+        "id": 2241328962,
+        "bil": 3,
+        "vikt": 1.2,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 3.0
+    },
+    {
+        "id": 2241329001,
+        "bil": 0,
+        "vikt": 6.7,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 10.2
+    },
+    {
+        "id": 2241329011,
+        "bil": 8,
+        "vikt": 10.9,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 12.6
+    },
+    {
+        "id": 2241329038,
+        "bil": 9,
+        "vikt": 7.6,
+        "fortjanst": 5,
+        "deadline": -2,
+        "volym": 6.6
+    },
+    {
+        "id": 2241329048,
+        "bil": 9,
+        "vikt": 1.5,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 6.1
+    },
+    {
+        "id": 2241329159,
+        "bil": 0,
+        "vikt": 6.8,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 7.7
+    },
+    {
+        "id": 2241329224,
+        "bil": 2,
+        "vikt": 6.2,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 12.7
+    },
+    {
+        "id": 2241329296,
+        "bil": 0,
+        "vikt": 10.0,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 17.8
+    },
+    {
+        "id": 2241329316,
+        "bil": 1,
+        "vikt": 6.0,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 19.9
+    },
+    {
+        "id": 2241329355,
+        "bil": 8,
+        "vikt": 0.5,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 6.4
+    },
+    {
+        "id": 2241329365,
+        "bil": 7,
+        "vikt": 7.6,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 13.7
+    },
+    {
+        "id": 2241329422,
+        "bil": 2,
+        "vikt": 3.0,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 8.6
+    },
+    {
+        "id": 2241329424,
+        "bil": 7,
+        "vikt": 8.7,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 6.4
+    },
+    {
+        "id": 2241329441,
+        "bil": 8,
+        "vikt": 9.9,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 16.9
+    },
+    {
+        "id": 2241329449,
+        "bil": 5,
+        "vikt": 7.7,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 0.5
+    },
+    {
+        "id": 2241329475,
+        "bil": 0,
+        "vikt": 1.8,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 1.4
+    },
+    {
+        "id": 2241329481,
+        "bil": 5,
+        "vikt": 3.9,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 1.2
+    },
+    {
+        "id": 2241329485,
+        "bil": 0,
+        "vikt": 9.6,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 2.1
+    },
+    {
+        "id": 2241329486,
+        "bil": 0,
+        "vikt": 7.2,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 14.9
+    },
+    {
+        "id": 2241329500,
+        "bil": 9,
+        "vikt": 5.0,
+        "fortjanst": 6,
+        "deadline": -5,
+        "volym": 5.1
+    },
+    {
+        "id": 2241329589,
+        "bil": 3,
+        "vikt": 6.6,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 15.0
+    },
+    {
+        "id": 2241329623,
+        "bil": 4,
+        "vikt": 8.3,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 13.4
+    },
+    {
+        "id": 2241329631,
+        "bil": 4,
+        "vikt": 6.2,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 5.4
+    },
+    {
+        "id": 2241329645,
+        "bil": 0,
+        "vikt": 5.0,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 16.2
+    },
+    {
+        "id": 2241329664,
+        "bil": 2,
+        "vikt": 1.0,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 7.6
+    },
+    {
+        "id": 2241329676,
+        "bil": 0,
+        "vikt": 11.9,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 7.9
+    },
+    {
+        "id": 2241329691,
+        "bil": 8,
+        "vikt": 6.3,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 5.9
+    },
+    {
+        "id": 2241329728,
+        "bil": 9,
+        "vikt": 10.9,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 0.8
+    },
+    {
+        "id": 2241329777,
+        "bil": 7,
+        "vikt": 8.7,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 1.0
+    },
+    {
+        "id": 2241329894,
+        "bil": 1,
+        "vikt": 7.3,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 2.2
+    },
+    {
+        "id": 2241329902,
+        "bil": 2,
+        "vikt": 0.4,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 4.6
+    },
+    {
+        "id": 2241329956,
+        "bil": 3,
+        "vikt": 4.3,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 7.4
+    },
+    {
+        "id": 2241329986,
+        "bil": 1,
+        "vikt": 2.8,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 3.0
+    },
+    {
+        "id": 2241329989,
+        "bil": 2,
+        "vikt": 7.6,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 18.7
+    },
+    {
+        "id": 2241329997,
+        "bil": 1,
+        "vikt": 6.4,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 2.8
+    },
+    {
+        "id": 2241330101,
+        "bil": 5,
+        "vikt": 0.1,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 2.2
+    },
+    {
+        "id": 2241330150,
+        "bil": 2,
+        "vikt": 12.0,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 3.0
+    },
+    {
+        "id": 2241330212,
+        "bil": 9,
+        "vikt": 7.3,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 9.6
+    },
+    {
+        "id": 2241330257,
+        "bil": 9,
+        "vikt": 8.3,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 8.3
+    },
+    {
+        "id": 2241330327,
+        "bil": 1,
+        "vikt": 0.5,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 17.2
+    },
+    {
+        "id": 2241330393,
+        "bil": 6,
+        "vikt": 1.4,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 20.0
+    },
+    {
+        "id": 2241330436,
+        "bil": 3,
+        "vikt": 1.3,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 12.6
+    },
+    {
+        "id": 2241330458,
+        "bil": 6,
+        "vikt": 4.3,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 7.7
+    },
+    {
+        "id": 2241330463,
+        "bil": 8,
+        "vikt": 4.1,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 9.2
+    },
+    {
+        "id": 2241330475,
+        "bil": 2,
+        "vikt": 0.4,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 8.6
+    },
+    {
+        "id": 2241330512,
+        "bil": 5,
+        "vikt": 11.5,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 9.6
+    },
+    {
+        "id": 2241330557,
+        "bil": 8,
+        "vikt": 11.1,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 1.4
+    },
+    {
+        "id": 2241330559,
+        "bil": 4,
+        "vikt": 8.4,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 8.1
+    },
+    {
+        "id": 2241330576,
+        "bil": 7,
+        "vikt": 7.2,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 19.1
+    },
+    {
+        "id": 2241330696,
+        "bil": 4,
+        "vikt": 3.4,
+        "fortjanst": 2,
+        "deadline": 7,
+        "volym": 19.4
+    },
+    {
+        "id": 2241330819,
+        "bil": 2,
+        "vikt": 10.2,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 10.8
+    },
+    {
+        "id": 2241330824,
+        "bil": 6,
+        "vikt": 2.9,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 14.6
+    },
+    {
+        "id": 2241330885,
+        "bil": 2,
+        "vikt": 4.0,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 6.1
+    },
+    {
+        "id": 2241330929,
+        "bil": 4,
+        "vikt": 9.9,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 18.9
+    },
+    {
+        "id": 2241330943,
+        "bil": 1,
+        "vikt": 7.7,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 8.1
+    },
+    {
+        "id": 2241330952,
+        "bil": 8,
+        "vikt": 2.2,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 14.5
+    },
+    {
+        "id": 2241330967,
+        "bil": 0,
+        "vikt": 0.7,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 9.4
+    },
+    {
+        "id": 2241331009,
+        "bil": 5,
+        "vikt": 4.8,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 11.1
+    },
+    {
+        "id": 2241331014,
+        "bil": 7,
+        "vikt": 3.5,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 7.0
+    },
+    {
+        "id": 2241331028,
+        "bil": 9,
+        "vikt": 3.7,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 10.2
+    },
+    {
+        "id": 2241331032,
+        "bil": 7,
+        "vikt": 2.4,
+        "fortjanst": 2,
+        "deadline": 5,
+        "volym": 14.0
+    },
+    {
+        "id": 2241331068,
+        "bil": 2,
+        "vikt": 7.5,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 12.6
+    },
+    {
+        "id": 2241331081,
+        "bil": 7,
+        "vikt": 3.7,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 2.4
+    },
+    {
+        "id": 2241331107,
+        "bil": 3,
+        "vikt": 6.3,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 4.3
+    },
+    {
+        "id": 2241331133,
+        "bil": 2,
+        "vikt": 10.6,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 6.0
+    },
+    {
+        "id": 2241331139,
+        "bil": 3,
+        "vikt": 0.4,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 13.6
+    },
+    {
+        "id": 2241331203,
+        "bil": 2,
+        "vikt": 10.8,
+        "fortjanst": 4,
+        "deadline": 0,
+        "volym": 13.9
+    },
+    {
+        "id": 2241331246,
+        "bil": 7,
+        "vikt": 3.0,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 13.5
+    },
+    {
+        "id": 2241331391,
+        "bil": 2,
+        "vikt": 4.5,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 19.2
+    },
+    {
+        "id": 2241331420,
+        "bil": 7,
+        "vikt": 8.9,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 4.1
+    },
+    {
+        "id": 2241331452,
+        "bil": 7,
+        "vikt": 10.4,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 10.5
+    },
+    {
+        "id": 2241331500,
+        "bil": 9,
+        "vikt": 3.9,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 19.5
+    },
+    {
+        "id": 2241331608,
+        "bil": 7,
+        "vikt": 2.8,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 1.2
+    },
+    {
+        "id": 2241331626,
+        "bil": 8,
+        "vikt": 10.5,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 0.4
+    },
+    {
+        "id": 2241331644,
+        "bil": 8,
+        "vikt": 0.7,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 14.5
+    },
+    {
+        "id": 2241331695,
+        "bil": 9,
+        "vikt": 1.9,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 9.2
+    },
+    {
+        "id": 2241331701,
+        "bil": 6,
+        "vikt": 5.1,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 12.4
+    },
+    {
+        "id": 2241331706,
+        "bil": 6,
+        "vikt": 4.2,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 0.2
+    },
+    {
+        "id": 2241331736,
+        "bil": 1,
+        "vikt": 4.8,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 11.6
+    },
+    {
+        "id": 2241331761,
+        "bil": 8,
+        "vikt": 9.6,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 4.6
+    },
+    {
+        "id": 2241331772,
+        "bil": 1,
+        "vikt": 10.0,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 6.0
+    },
+    {
+        "id": 2241331774,
+        "bil": 1,
+        "vikt": 11.8,
+        "fortjanst": 3,
+        "deadline": -4,
+        "volym": 5.9
+    },
+    {
+        "id": 2241331779,
+        "bil": 6,
+        "vikt": 5.4,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 16.6
+    },
+    {
+        "id": 2241331781,
+        "bil": 9,
+        "vikt": 1.5,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 4.2
+    },
+    {
+        "id": 2241331823,
+        "bil": 5,
+        "vikt": 11.2,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 2.0
+    },
+    {
+        "id": 2241331850,
+        "bil": 9,
+        "vikt": 0.4,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 10.1
+    },
+    {
+        "id": 2241331861,
+        "bil": 2,
+        "vikt": 5.7,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 3.1
+    },
+    {
+        "id": 2241331869,
+        "bil": 3,
+        "vikt": 1.8,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 8.5
+    },
+    {
+        "id": 2241331878,
+        "bil": 1,
+        "vikt": 4.5,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 1.6
+    },
+    {
+        "id": 2241331900,
+        "bil": 5,
+        "vikt": 4.9,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 8.8
+    },
+    {
+        "id": 2241331945,
+        "bil": 5,
+        "vikt": 9.3,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 13.6
+    },
+    {
+        "id": 2241331994,
+        "bil": 4,
+        "vikt": 9.1,
+        "fortjanst": 5,
+        "deadline": -3,
+        "volym": 7.7
+    },
+    {
+        "id": 2241332002,
+        "bil": 9,
+        "vikt": 1.7,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 6.1
+    },
+    {
+        "id": 2241332009,
+        "bil": 5,
+        "vikt": 2.5,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 19.6
+    },
+    {
+        "id": 2241332049,
+        "bil": 6,
+        "vikt": 8.0,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 10.8
+    },
+    {
+        "id": 2241332057,
+        "bil": 5,
+        "vikt": 2.3,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 18.2
+    },
+    {
+        "id": 2241332076,
+        "bil": 8,
+        "vikt": 0.9,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 8.4
+    },
+    {
+        "id": 2241332081,
+        "bil": 8,
+        "vikt": 6.5,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 4.9
+    },
+    {
+        "id": 2241332083,
+        "bil": 2,
+        "vikt": 1.6,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 3.6
+    },
+    {
+        "id": 2241332090,
+        "bil": 1,
+        "vikt": 6.9,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 14.6
+    },
+    {
+        "id": 2241332120,
+        "bil": 0,
+        "vikt": 7.7,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 4.1
+    },
+    {
+        "id": 2241332199,
+        "bil": 5,
+        "vikt": 4.0,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 5.7
+    },
+    {
+        "id": 2241332283,
+        "bil": 1,
+        "vikt": 7.5,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 14.8
+    },
+    {
+        "id": 2241332369,
+        "bil": 7,
+        "vikt": 10.6,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 5.5
+    },
+    {
+        "id": 2241332381,
+        "bil": 4,
+        "vikt": 3.4,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 15.0
+    },
+    {
+        "id": 2241332418,
+        "bil": 0,
+        "vikt": 6.5,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 16.6
+    },
+    {
+        "id": 2241332435,
+        "bil": 5,
+        "vikt": 10.4,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 13.1
+    },
+    {
+        "id": 2241332439,
+        "bil": 4,
+        "vikt": 8.5,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 6.9
+    },
+    {
+        "id": 2241332483,
+        "bil": 8,
+        "vikt": 3.9,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 19.7
+    },
+    {
+        "id": 2241332512,
+        "bil": 5,
+        "vikt": 5.8,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 18.8
+    },
+    {
+        "id": 2241332526,
+        "bil": 4,
+        "vikt": 10.5,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 0.7
+    },
+    {
+        "id": 2241332535,
+        "bil": 5,
+        "vikt": 11.8,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 12.0
+    },
+    {
+        "id": 2241332542,
+        "bil": 8,
+        "vikt": 2.7,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 11.4
+    },
+    {
+        "id": 2241332630,
+        "bil": 7,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 19.4
+    },
+    {
+        "id": 2241332651,
+        "bil": 4,
+        "vikt": 2.9,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 4.2
+    },
+    {
+        "id": 2241332658,
+        "bil": 9,
+        "vikt": 6.2,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 19.3
+    },
+    {
+        "id": 2241332662,
+        "bil": 6,
+        "vikt": 5.7,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 5.3
+    },
+    {
+        "id": 2241332666,
+        "bil": 5,
+        "vikt": 11.0,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 15.7
+    },
+    {
+        "id": 2241332686,
+        "bil": 2,
+        "vikt": 5.8,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 6.0
+    },
+    {
+        "id": 2241332697,
+        "bil": 2,
+        "vikt": 2.3,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 3.3
+    },
+    {
+        "id": 2241332728,
+        "bil": 6,
+        "vikt": 2.0,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 2.1
+    },
+    {
+        "id": 2241332736,
+        "bil": 9,
+        "vikt": 0.3,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 6.0
+    },
+    {
+        "id": 2241332774,
+        "bil": 8,
+        "vikt": 2.0,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 2.4
+    },
+    {
+        "id": 2241332795,
+        "bil": 4,
+        "vikt": 9.7,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 7.7
+    },
+    {
+        "id": 2241332810,
+        "bil": 0,
+        "vikt": 1.5,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 4.6
+    },
+    {
+        "id": 2241332833,
+        "bil": 6,
+        "vikt": 2.5,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 0.3
+    },
+    {
+        "id": 2241332866,
+        "bil": 1,
+        "vikt": 5.3,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 12.1
+    },
+    {
+        "id": 2241332940,
+        "bil": 7,
+        "vikt": 7.1,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 2.2
+    },
+    {
+        "id": 2241332955,
+        "bil": 1,
+        "vikt": 4.0,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 8.9
+    },
+    {
+        "id": 2241332956,
+        "bil": 0,
+        "vikt": 3.3,
+        "fortjanst": 1,
+        "deadline": 2,
+        "volym": 9.2
+    },
+    {
+        "id": 2241333025,
+        "bil": 2,
+        "vikt": 8.0,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 12.1
+    },
+    {
+        "id": 2241333032,
+        "bil": 4,
+        "vikt": 7.5,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 9.8
+    },
+    {
+        "id": 2241333049,
+        "bil": 8,
+        "vikt": 8.5,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 9.6
+    },
+    {
+        "id": 2241333090,
+        "bil": 3,
+        "vikt": 1.5,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 6.2
+    },
+    {
+        "id": 2241333108,
+        "bil": 1,
+        "vikt": 11.6,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 5.0
+    },
+    {
+        "id": 2241333170,
+        "bil": 1,
+        "vikt": 5.7,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 11.6
+    },
+    {
+        "id": 2241333199,
+        "bil": 5,
+        "vikt": 7.6,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 15.0
+    },
+    {
+        "id": 2241333298,
+        "bil": 7,
+        "vikt": 1.1,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 3.9
+    },
+    {
+        "id": 2241333324,
+        "bil": 5,
+        "vikt": 2.5,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 9.0
+    },
+    {
+        "id": 2241333345,
+        "bil": 7,
+        "vikt": 11.1,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 9.5
+    },
+    {
+        "id": 2241333368,
+        "bil": 8,
+        "vikt": 5.0,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 9.4
+    },
+    {
+        "id": 2241333393,
+        "bil": 5,
+        "vikt": 1.1,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 3.7
+    },
+    {
+        "id": 2241333408,
+        "bil": 4,
+        "vikt": 7.6,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 1.5
+    },
+    {
+        "id": 2241333442,
+        "bil": 9,
+        "vikt": 6.0,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 19.8
+    },
+    {
+        "id": 2241333462,
+        "bil": 9,
+        "vikt": 0.4,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 2.9
+    },
+    {
+        "id": 2241333476,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 5.0
+    },
+    {
+        "id": 2241333491,
+        "bil": 4,
+        "vikt": 5.4,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 6.3
+    },
+    {
+        "id": 2241333554,
+        "bil": 0,
+        "vikt": 6.4,
+        "fortjanst": 3,
+        "deadline": -1,
+        "volym": 6.0
+    },
+    {
+        "id": 2241333563,
+        "bil": 0,
+        "vikt": 7.8,
+        "fortjanst": 1,
+        "deadline": 8,
+        "volym": 3.6
+    },
+    {
+        "id": 2241333583,
+        "bil": 1,
+        "vikt": 9.4,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 0.6
+    },
+    {
+        "id": 2241333657,
+        "bil": 1,
+        "vikt": 2.0,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 11.4
+    },
+    {
+        "id": 2241333696,
+        "bil": 7,
+        "vikt": 1.6,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 6.6
+    },
+    {
+        "id": 2241333804,
+        "bil": 2,
+        "vikt": 0.3,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 1.8
+    },
+    {
+        "id": 2241333812,
+        "bil": 4,
+        "vikt": 7.6,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 10.2
+    },
+    {
+        "id": 2241333863,
+        "bil": 7,
+        "vikt": 6.9,
+        "fortjanst": 9,
+        "deadline": -1,
+        "volym": 9.5
+    },
+    {
+        "id": 2241333934,
+        "bil": 1,
+        "vikt": 10.1,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 4.5
+    },
+    {
+        "id": 2241333954,
+        "bil": 4,
+        "vikt": 1.0,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 8.8
+    },
+    {
+        "id": 2241334031,
+        "bil": 6,
+        "vikt": 8.9,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 9.9
+    },
+    {
+        "id": 2241334056,
+        "bil": 7,
+        "vikt": 9.1,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 19.5
+    },
+    {
+        "id": 2241334082,
+        "bil": 3,
+        "vikt": 11.7,
+        "fortjanst": 7,
+        "deadline": -3,
+        "volym": 11.5
+    },
+    {
+        "id": 2241334100,
+        "bil": 1,
+        "vikt": 4.6,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 4.7
+    },
+    {
+        "id": 2241334104,
+        "bil": 7,
+        "vikt": 6.0,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 12.0
+    },
+    {
+        "id": 2241334109,
+        "bil": 5,
+        "vikt": 6.3,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 7.6
+    },
+    {
+        "id": 2241334113,
+        "bil": 6,
+        "vikt": 9.0,
+        "fortjanst": 3,
+        "deadline": 1,
+        "volym": 10.1
+    },
+    {
+        "id": 2241334122,
+        "bil": 3,
+        "vikt": 2.2,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 4.7
+    },
+    {
+        "id": 2241334174,
+        "bil": 4,
+        "vikt": 7.6,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 4.1
+    },
+    {
+        "id": 2241334202,
+        "bil": 4,
+        "vikt": 0.8,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 1.7
+    },
+    {
+        "id": 2241334213,
+        "bil": 7,
+        "vikt": 8.6,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 19.1
+    },
+    {
+        "id": 2241334230,
+        "bil": 7,
+        "vikt": 6.8,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 10.9
+    },
+    {
+        "id": 2241334241,
+        "bil": 7,
+        "vikt": 2.8,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 14.4
+    },
+    {
+        "id": 2241334251,
+        "bil": 6,
+        "vikt": 0.7,
+        "fortjanst": 3,
+        "deadline": 0,
+        "volym": 2.8
+    },
+    {
+        "id": 2241334253,
+        "bil": 6,
+        "vikt": 9.0,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 8.2
+    },
+    {
+        "id": 2241334260,
+        "bil": 1,
+        "vikt": 1.8,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 9.9
+    },
+    {
+        "id": 2241334272,
+        "bil": 8,
+        "vikt": 3.7,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 1.6
+    },
+    {
+        "id": 2241334277,
+        "bil": 5,
+        "vikt": 4.6,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 15.1
+    },
+    {
+        "id": 2241334283,
+        "bil": 8,
+        "vikt": 8.6,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 11.3
+    },
+    {
+        "id": 2241334309,
+        "bil": 7,
+        "vikt": 4.3,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 4.0
+    },
+    {
+        "id": 2241334352,
+        "bil": 6,
+        "vikt": 0.7,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 2.8
+    },
+    {
+        "id": 2241334385,
+        "bil": 4,
+        "vikt": 4.6,
+        "fortjanst": 7,
+        "deadline": -3,
+        "volym": 12.2
+    },
+    {
+        "id": 2241334391,
+        "bil": 2,
+        "vikt": 11.5,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 2.2
+    },
+    {
+        "id": 2241334407,
+        "bil": 4,
+        "vikt": 8.4,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 2.6
+    },
+    {
+        "id": 2241334430,
+        "bil": 1,
+        "vikt": 8.7,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 1.5
+    },
+    {
+        "id": 2241334436,
+        "bil": 3,
+        "vikt": 7.4,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 5.4
+    },
+    {
+        "id": 2241334516,
+        "bil": 4,
+        "vikt": 1.2,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 6.9
+    },
+    {
+        "id": 2241334523,
+        "bil": 1,
+        "vikt": 6.7,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 12.6
+    },
+    {
+        "id": 2241334551,
+        "bil": 5,
+        "vikt": 10.3,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 19.1
+    },
+    {
+        "id": 2241334556,
+        "bil": 4,
+        "vikt": 9.1,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 9.1
+    },
+    {
+        "id": 2241334578,
+        "bil": 9,
+        "vikt": 4.3,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 8.3
+    },
+    {
+        "id": 2241334586,
+        "bil": 2,
+        "vikt": 4.7,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 2.7
+    },
+    {
+        "id": 2241334639,
+        "bil": 3,
+        "vikt": 2.9,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 10.9
+    },
+    {
+        "id": 2241334644,
+        "bil": 9,
+        "vikt": 10.6,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 9.6
+    },
+    {
+        "id": 2241334677,
+        "bil": 9,
+        "vikt": 9.0,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 10.4
+    },
+    {
+        "id": 2241334752,
+        "bil": 3,
+        "vikt": 3.7,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 4.9
+    },
+    {
+        "id": 2241334800,
+        "bil": 1,
+        "vikt": 3.6,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 13.7
+    },
+    {
+        "id": 2241334839,
+        "bil": 8,
+        "vikt": 4.0,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 2.3
+    },
+    {
+        "id": 2241334864,
+        "bil": 3,
+        "vikt": 6.9,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 8.9
+    },
+    {
+        "id": 2241334878,
+        "bil": 8,
+        "vikt": 1.8,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 12.3
+    },
+    {
+        "id": 2241334946,
+        "bil": 9,
+        "vikt": 1.8,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 2.3
+    },
+    {
+        "id": 2241334966,
+        "bil": 8,
+        "vikt": 3.1,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 16.0
+    },
+    {
+        "id": 2241335008,
+        "bil": 0,
+        "vikt": 3.9,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 0.6
+    },
+    {
+        "id": 2241335013,
+        "bil": 4,
+        "vikt": 10.3,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 7.4
+    },
+    {
+        "id": 2241335036,
+        "bil": 2,
+        "vikt": 1.4,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 4.9
+    },
+    {
+        "id": 2241335083,
+        "bil": 1,
+        "vikt": 11.6,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 13.9
+    },
+    {
+        "id": 2241335158,
+        "bil": 6,
+        "vikt": 10.4,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 10.0
+    },
+    {
+        "id": 2241335196,
+        "bil": 1,
+        "vikt": 11.7,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 17.2
+    },
+    {
+        "id": 2241335200,
+        "bil": 8,
+        "vikt": 6.8,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 6.6
+    },
+    {
+        "id": 2241335258,
+        "bil": 9,
+        "vikt": 3.5,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 14.8
+    },
+    {
+        "id": 2241335401,
+        "bil": 0,
+        "vikt": 11.0,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 10.5
+    },
+    {
+        "id": 2241335413,
+        "bil": 4,
+        "vikt": 3.0,
+        "fortjanst": 4,
+        "deadline": 0,
+        "volym": 15.4
+    },
+    {
+        "id": 2241335471,
+        "bil": 5,
+        "vikt": 10.4,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 11.2
+    },
+    {
+        "id": 2241335472,
+        "bil": 9,
+        "vikt": 5.1,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 1.4
+    },
+    {
+        "id": 2241335545,
+        "bil": 0,
+        "vikt": 1.8,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 1.0
+    },
+    {
+        "id": 2241335634,
+        "bil": 2,
+        "vikt": 6.3,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 6.7
+    },
+    {
+        "id": 2241335640,
+        "bil": 9,
+        "vikt": 3.0,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 3.2
+    },
+    {
+        "id": 2241335739,
+        "bil": 0,
+        "vikt": 1.8,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 9.3
+    },
+    {
+        "id": 2241335744,
+        "bil": 3,
+        "vikt": 12.0,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 13.8
+    },
+    {
+        "id": 2241335756,
+        "bil": 2,
+        "vikt": 9.1,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 20.0
+    },
+    {
+        "id": 2241335759,
+        "bil": 3,
+        "vikt": 9.7,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 17.2
+    },
+    {
+        "id": 2241335769,
+        "bil": 9,
+        "vikt": 7.8,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 3.1
+    },
+    {
+        "id": 2241335786,
+        "bil": 0,
+        "vikt": 4.0,
+        "fortjanst": 1,
+        "deadline": 5,
+        "volym": 15.9
+    },
+    {
+        "id": 2241335789,
+        "bil": 2,
+        "vikt": 3.1,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 9.5
+    },
+    {
+        "id": 2241335795,
+        "bil": 5,
+        "vikt": 5.9,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 10.5
+    },
+    {
+        "id": 2241335805,
+        "bil": 2,
+        "vikt": 2.3,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 12.8
+    },
+    {
+        "id": 2241335818,
+        "bil": 3,
+        "vikt": 5.9,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 15.0
+    },
+    {
+        "id": 2241335852,
+        "bil": 7,
+        "vikt": 10.9,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 18.3
+    },
+    {
+        "id": 2241335858,
+        "bil": 8,
+        "vikt": 1.5,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 14.9
+    },
+    {
+        "id": 2241335885,
+        "bil": 6,
+        "vikt": 11.9,
+        "fortjanst": 3,
+        "deadline": -2,
+        "volym": 8.4
+    },
+    {
+        "id": 2241335903,
+        "bil": 3,
+        "vikt": 5.0,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 18.6
+    },
+    {
+        "id": 2241335940,
+        "bil": 3,
+        "vikt": 1.6,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 2.3
+    },
+    {
+        "id": 2241335997,
+        "bil": 7,
+        "vikt": 0.4,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 5.5
+    },
+    {
+        "id": 2241336003,
+        "bil": 2,
+        "vikt": 4.4,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 3.0
+    },
+    {
+        "id": 2241336066,
+        "bil": 9,
+        "vikt": 6.1,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 19.8
+    },
+    {
+        "id": 2241336079,
+        "bil": 8,
+        "vikt": 4.7,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 13.0
+    },
+    {
+        "id": 2241336090,
+        "bil": 1,
+        "vikt": 1.9,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 4.3
+    },
+    {
+        "id": 2241336132,
+        "bil": 6,
+        "vikt": 1.6,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 16.2
+    },
+    {
+        "id": 2241336142,
+        "bil": 5,
+        "vikt": 11.3,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 19.6
+    },
+    {
+        "id": 2241336212,
+        "bil": 5,
+        "vikt": 8.2,
+        "fortjanst": 1,
+        "deadline": -2,
+        "volym": 8.8
+    },
+    {
+        "id": 2241336236,
+        "bil": 0,
+        "vikt": 11.9,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 16.3
+    },
+    {
+        "id": 2241336241,
+        "bil": 1,
+        "vikt": 8.9,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 9.9
+    },
+    {
+        "id": 2241336286,
+        "bil": 6,
+        "vikt": 0.2,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 4.6
+    },
+    {
+        "id": 2241336340,
+        "bil": 6,
+        "vikt": 4.5,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 2.0
+    },
+    {
+        "id": 2241336385,
+        "bil": 2,
+        "vikt": 7.3,
+        "fortjanst": 5,
+        "deadline": -2,
+        "volym": 9.2
+    },
+    {
+        "id": 2241336407,
+        "bil": 9,
+        "vikt": 9.4,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 16.4
+    },
+    {
+        "id": 2241336423,
+        "bil": 2,
+        "vikt": 1.9,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 18.6
+    },
+    {
+        "id": 2241336455,
+        "bil": 0,
+        "vikt": 7.7,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 18.2
+    },
+    {
+        "id": 2241336462,
+        "bil": 8,
+        "vikt": 3.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 17.8
+    },
+    {
+        "id": 2241336489,
+        "bil": 1,
+        "vikt": 5.3,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 0.4
+    },
+    {
+        "id": 2241336560,
+        "bil": 2,
+        "vikt": 3.9,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 11.6
+    },
+    {
+        "id": 2241336597,
+        "bil": 8,
+        "vikt": 2.8,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 6.1
+    },
+    {
+        "id": 2241336599,
+        "bil": 0,
+        "vikt": 7.0,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 17.9
+    },
+    {
+        "id": 2241336615,
+        "bil": 1,
+        "vikt": 9.9,
+        "fortjanst": 3,
+        "deadline": 3,
+        "volym": 18.0
+    },
+    {
+        "id": 2241336632,
+        "bil": 4,
+        "vikt": 7.8,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 13.0
+    },
+    {
+        "id": 2241336645,
+        "bil": 3,
+        "vikt": 7.9,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 14.8
+    },
+    {
+        "id": 2241336649,
+        "bil": 8,
+        "vikt": 4.4,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 6.4
+    },
+    {
+        "id": 2241336651,
+        "bil": 7,
+        "vikt": 5.0,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 8.4
+    },
+    {
+        "id": 2241336689,
+        "bil": 0,
+        "vikt": 1.2,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 3.8
+    },
+    {
+        "id": 2241336706,
+        "bil": 7,
+        "vikt": 2.1,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 6.9
+    },
+    {
+        "id": 2241336742,
+        "bil": 3,
+        "vikt": 6.9,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 15.2
+    },
+    {
+        "id": 2241336782,
+        "bil": 2,
+        "vikt": 0.8,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 12.8
+    },
+    {
+        "id": 2241336825,
+        "bil": 3,
+        "vikt": 1.9,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 8.1
+    },
+    {
+        "id": 2241336875,
+        "bil": 3,
+        "vikt": 9.4,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 9.2
+    },
+    {
+        "id": 2241336887,
+        "bil": 1,
+        "vikt": 0.5,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 8.7
+    },
+    {
+        "id": 2241336914,
+        "bil": 8,
+        "vikt": 8.5,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 13.8
+    },
+    {
+        "id": 2241336943,
+        "bil": 7,
+        "vikt": 9.4,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 8.1
+    },
+    {
+        "id": 2241336947,
+        "bil": 3,
+        "vikt": 1.1,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 7.9
+    },
+    {
+        "id": 2241336976,
+        "bil": 9,
+        "vikt": 9.6,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 13.4
+    },
+    {
+        "id": 2241336986,
+        "bil": 2,
+        "vikt": 3.8,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 7.0
+    },
+    {
+        "id": 2241337021,
+        "bil": 2,
+        "vikt": 1.3,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 12.1
+    },
+    {
+        "id": 2241337028,
+        "bil": 9,
+        "vikt": 10.6,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 5.6
+    },
+    {
+        "id": 2241337035,
+        "bil": 4,
+        "vikt": 10.6,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 8.9
+    },
+    {
+        "id": 2241337041,
+        "bil": 6,
+        "vikt": 3.5,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 2.5
+    },
+    {
+        "id": 2241337060,
+        "bil": 0,
+        "vikt": 9.1,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 5.9
+    },
+    {
+        "id": 2241337079,
+        "bil": 0,
+        "vikt": 10.3,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 7.4
+    },
+    {
+        "id": 2241337160,
+        "bil": 1,
+        "vikt": 7.8,
+        "fortjanst": 1,
+        "deadline": 8,
+        "volym": 18.2
+    },
+    {
+        "id": 2241337187,
+        "bil": 0,
+        "vikt": 5.5,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 1.8
+    },
+    {
+        "id": 2241337226,
+        "bil": 2,
+        "vikt": 4.4,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 8.1
+    },
+    {
+        "id": 2241337227,
+        "bil": 1,
+        "vikt": 5.0,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 12.3
+    },
+    {
+        "id": 2241337253,
+        "bil": 0,
+        "vikt": 8.1,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 0.7
+    },
+    {
+        "id": 2241337313,
+        "bil": 0,
+        "vikt": 8.4,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 19.7
+    },
+    {
+        "id": 2241337326,
+        "bil": 9,
+        "vikt": 2.4,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 2.6
+    },
+    {
+        "id": 2241337354,
+        "bil": 7,
+        "vikt": 2.7,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 8.5
+    },
+    {
+        "id": 2241337386,
+        "bil": 6,
+        "vikt": 4.9,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 6.0
+    },
+    {
+        "id": 2241337391,
+        "bil": 5,
+        "vikt": 2.9,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 1.0
+    },
+    {
+        "id": 2241337400,
+        "bil": 5,
+        "vikt": 3.8,
+        "fortjanst": 2,
+        "deadline": 7,
+        "volym": 10.8
+    },
+    {
+        "id": 2241337402,
+        "bil": 9,
+        "vikt": 3.6,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 6.4
+    },
+    {
+        "id": 2241337414,
+        "bil": 7,
+        "vikt": 3.5,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 16.1
+    },
+    {
+        "id": 2241337479,
+        "bil": 0,
+        "vikt": 5.2,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 7.8
+    },
+    {
+        "id": 2241337557,
+        "bil": 6,
+        "vikt": 10.5,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 3.9
+    },
+    {
+        "id": 2241337622,
+        "bil": 1,
+        "vikt": 9.6,
+        "fortjanst": 8,
+        "deadline": -3,
+        "volym": 5.6
+    },
+    {
+        "id": 2241337633,
+        "bil": 0,
+        "vikt": 2.6,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 3.5
+    },
+    {
+        "id": 2241337650,
+        "bil": 7,
+        "vikt": 5.3,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 10.5
+    },
+    {
+        "id": 2241337777,
+        "bil": 7,
+        "vikt": 5.5,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 8.1
+    },
+    {
+        "id": 2241337800,
+        "bil": 6,
+        "vikt": 6.3,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 10.5
+    },
+    {
+        "id": 2241337852,
+        "bil": 8,
+        "vikt": 1.7,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 5.2
+    },
+    {
+        "id": 2241337927,
+        "bil": 0,
+        "vikt": 1.4,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 9.7
+    },
+    {
+        "id": 2241337951,
+        "bil": 0,
+        "vikt": 10.7,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 1.9
+    },
+    {
+        "id": 2241337992,
+        "bil": 6,
+        "vikt": 9.8,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 12.2
+    },
+    {
+        "id": 2241338003,
+        "bil": 1,
+        "vikt": 10.8,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 0.1
+    },
+    {
+        "id": 2241338059,
+        "bil": 4,
+        "vikt": 0.6,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 9.7
+    },
+    {
+        "id": 2241338075,
+        "bil": 6,
+        "vikt": 11.2,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 11.6
+    },
+    {
+        "id": 2241338103,
+        "bil": 8,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 7.0
+    },
+    {
+        "id": 2241338107,
+        "bil": 7,
+        "vikt": 7.8,
+        "fortjanst": 2,
+        "deadline": 0,
+        "volym": 4.9
+    },
+    {
+        "id": 2241338111,
+        "bil": 0,
+        "vikt": 7.2,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 0.5
+    },
+    {
+        "id": 2241338127,
+        "bil": 2,
+        "vikt": 6.7,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 8.3
+    },
+    {
+        "id": 2241338268,
+        "bil": 5,
+        "vikt": 3.6,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 6.9
+    },
+    {
+        "id": 2241338283,
+        "bil": 2,
+        "vikt": 2.3,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 2.4
+    },
+    {
+        "id": 2241338347,
+        "bil": 3,
+        "vikt": 9.3,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 15.0
+    },
+    {
+        "id": 2241338380,
+        "bil": 4,
+        "vikt": 4.8,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 15.5
+    },
+    {
+        "id": 2241338405,
+        "bil": 9,
+        "vikt": 4.5,
+        "fortjanst": 2,
+        "deadline": -3,
+        "volym": 8.7
+    },
+    {
+        "id": 2241338418,
+        "bil": 8,
+        "vikt": 11.9,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 0.1
+    },
+    {
+        "id": 2241338433,
+        "bil": 1,
+        "vikt": 9.3,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 10.7
+    },
+    {
+        "id": 2241338437,
+        "bil": 1,
+        "vikt": 5.2,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 3.8
+    },
+    {
+        "id": 2241338540,
+        "bil": 5,
+        "vikt": 4.7,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 10.7
+    },
+    {
+        "id": 2241338546,
+        "bil": 0,
+        "vikt": 2.9,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 5.7
+    },
+    {
+        "id": 2241338563,
+        "bil": 5,
+        "vikt": 0.7,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 12.5
+    },
+    {
+        "id": 2241338569,
+        "bil": 3,
+        "vikt": 2.4,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 15.9
+    },
+    {
+        "id": 2241338619,
+        "bil": 9,
+        "vikt": 2.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 12.1
+    },
+    {
+        "id": 2241338643,
+        "bil": 2,
+        "vikt": 9.7,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 3.2
+    },
+    {
+        "id": 2241338657,
+        "bil": 7,
+        "vikt": 3.8,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 9.3
+    },
+    {
+        "id": 2241338806,
+        "bil": 5,
+        "vikt": 0.3,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 16.5
+    },
+    {
+        "id": 2241338923,
+        "bil": 2,
+        "vikt": 8.9,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 9.3
+    },
+    {
+        "id": 2241338973,
+        "bil": 8,
+        "vikt": 0.9,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 1.2
+    },
+    {
+        "id": 2241339003,
+        "bil": 5,
+        "vikt": 9.9,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 1.7
+    },
+    {
+        "id": 2241339049,
+        "bil": 3,
+        "vikt": 1.3,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 6.0
+    },
+    {
+        "id": 2241339100,
+        "bil": 3,
+        "vikt": 2.0,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 1.5
+    },
+    {
+        "id": 2241339126,
+        "bil": 0,
+        "vikt": 5.8,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 13.4
+    },
+    {
+        "id": 2241339210,
+        "bil": 8,
+        "vikt": 3.0,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 3.8
+    },
+    {
+        "id": 2241339309,
+        "bil": 0,
+        "vikt": 4.7,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 4.5
+    },
+    {
+        "id": 2241339390,
+        "bil": 7,
+        "vikt": 3.9,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 8.9
+    },
+    {
+        "id": 2241339402,
+        "bil": 1,
+        "vikt": 4.1,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 6.6
+    },
+    {
+        "id": 2241339441,
+        "bil": 5,
+        "vikt": 10.5,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 16.6
+    },
+    {
+        "id": 2241339485,
+        "bil": 9,
+        "vikt": 11.7,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 0.2
+    },
+    {
+        "id": 2241339495,
+        "bil": 1,
+        "vikt": 1.7,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 15.5
+    },
+    {
+        "id": 2241339518,
+        "bil": 2,
+        "vikt": 9.1,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 9.8
+    },
+    {
+        "id": 2241339520,
+        "bil": 3,
+        "vikt": 6.8,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 19.8
+    },
+    {
+        "id": 2241339529,
+        "bil": 3,
+        "vikt": 2.2,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 11.1
+    },
+    {
+        "id": 2241339563,
+        "bil": 8,
+        "vikt": 0.7,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 6.9
+    },
+    {
+        "id": 2241339584,
+        "bil": 3,
+        "vikt": 5.0,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 6.3
+    },
+    {
+        "id": 2241339652,
+        "bil": 7,
+        "vikt": 1.8,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 3.1
+    },
+    {
+        "id": 2241339653,
+        "bil": 7,
+        "vikt": 0.8,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 4.6
+    },
+    {
+        "id": 2241339701,
+        "bil": 0,
+        "vikt": 7.2,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 17.2
+    },
+    {
+        "id": 2241339702,
+        "bil": 2,
+        "vikt": 7.2,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 2.1
+    },
+    {
+        "id": 2241339711,
+        "bil": 6,
+        "vikt": 4.8,
+        "fortjanst": 5,
+        "deadline": -3,
+        "volym": 9.6
+    },
+    {
+        "id": 2241339726,
+        "bil": 6,
+        "vikt": 4.3,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 8.4
+    },
+    {
+        "id": 2241339727,
+        "bil": 6,
+        "vikt": 1.2,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 9.1
+    },
+    {
+        "id": 2241339763,
+        "bil": 1,
+        "vikt": 1.0,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 9.1
+    },
+    {
+        "id": 2241339772,
+        "bil": 8,
+        "vikt": 5.0,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 0.5
+    },
+    {
+        "id": 2241339793,
+        "bil": 3,
+        "vikt": 10.0,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 15.8
+    },
+    {
+        "id": 2241339856,
+        "bil": 6,
+        "vikt": 6.7,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 16.2
+    },
+    {
+        "id": 2241339923,
+        "bil": 0,
+        "vikt": 0.1,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 8.8
+    },
+    {
+        "id": 2241339957,
+        "bil": 4,
+        "vikt": 8.2,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 18.0
+    },
+    {
+        "id": 2241340023,
+        "bil": 4,
+        "vikt": 4.1,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 1.1
+    },
+    {
+        "id": 2241340059,
+        "bil": 9,
+        "vikt": 9.3,
+        "fortjanst": 2,
+        "deadline": 7,
+        "volym": 0.8
+    },
+    {
+        "id": 2241340135,
+        "bil": 9,
+        "vikt": 0.2,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 11.3
+    },
+    {
+        "id": 2241340144,
+        "bil": 7,
+        "vikt": 7.1,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 7.6
+    },
+    {
+        "id": 2241340189,
+        "bil": 4,
+        "vikt": 8.6,
+        "fortjanst": 9,
+        "deadline": -1,
+        "volym": 6.6
+    },
+    {
+        "id": 2241340213,
+        "bil": 7,
+        "vikt": 5.1,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 8.4
+    },
+    {
+        "id": 2241340263,
+        "bil": 4,
+        "vikt": 3.7,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 12.7
+    },
+    {
+        "id": 2241340275,
+        "bil": 6,
+        "vikt": 3.0,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 5.2
+    },
+    {
+        "id": 2241340287,
+        "bil": 0,
+        "vikt": 4.3,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 1.2
+    },
+    {
+        "id": 2241340293,
+        "bil": 2,
+        "vikt": 10.2,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 10.0
+    },
+    {
+        "id": 2241340297,
+        "bil": 9,
+        "vikt": 2.9,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 10.1
+    },
+    {
+        "id": 2241340338,
+        "bil": 3,
+        "vikt": 12.0,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 15.1
+    },
+    {
+        "id": 2241340450,
+        "bil": 4,
+        "vikt": 4.0,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 8.8
+    },
+    {
+        "id": 2241340531,
+        "bil": 2,
+        "vikt": 6.6,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 7.7
+    },
+    {
+        "id": 2241340532,
+        "bil": 7,
+        "vikt": 11.3,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 2.5
+    },
+    {
+        "id": 2241340545,
+        "bil": 9,
+        "vikt": 9.0,
+        "fortjanst": 3,
+        "deadline": 3,
+        "volym": 4.8
+    },
+    {
+        "id": 2241340572,
+        "bil": 3,
+        "vikt": 2.1,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 2.4
+    },
+    {
+        "id": 2241340599,
+        "bil": 4,
+        "vikt": 1.4,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 4.4
+    },
+    {
+        "id": 2241340643,
+        "bil": 1,
+        "vikt": 6.6,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 7.6
+    },
+    {
+        "id": 2241340681,
+        "bil": 8,
+        "vikt": 8.6,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 11.9
+    },
+    {
+        "id": 2241340688,
+        "bil": 9,
+        "vikt": 3.2,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 12.8
+    },
+    {
+        "id": 2241340697,
+        "bil": 2,
+        "vikt": 2.4,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 5.3
+    },
+    {
+        "id": 2241340786,
+        "bil": 6,
+        "vikt": 11.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 1.8
+    },
+    {
+        "id": 2241340798,
+        "bil": 7,
+        "vikt": 11.4,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 13.5
+    },
+    {
+        "id": 2241340815,
+        "bil": 3,
+        "vikt": 1.9,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 1.9
+    },
+    {
+        "id": 2241340848,
+        "bil": 7,
+        "vikt": 4.1,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 0.4
+    },
+    {
+        "id": 2241340853,
+        "bil": 9,
+        "vikt": 0.8,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 7.3
+    },
+    {
+        "id": 2241340864,
+        "bil": 8,
+        "vikt": 8.3,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 9.8
+    },
+    {
+        "id": 2241340903,
+        "bil": 6,
+        "vikt": 3.7,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 2.2
+    },
+    {
+        "id": 2241340915,
+        "bil": 6,
+        "vikt": 4.0,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 5.0
+    },
+    {
+        "id": 2241341052,
+        "bil": 3,
+        "vikt": 2.8,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 4.0
+    },
+    {
+        "id": 2241341118,
+        "bil": 1,
+        "vikt": 7.7,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 5.4
+    },
+    {
+        "id": 2241341143,
+        "bil": 9,
+        "vikt": 0.8,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 6.4
+    },
+    {
+        "id": 2241341176,
+        "bil": 1,
+        "vikt": 8.8,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 9.5
+    },
+    {
+        "id": 2241341199,
+        "bil": 6,
+        "vikt": 5.0,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 8.4
+    },
+    {
+        "id": 2241341275,
+        "bil": 9,
+        "vikt": 7.8,
+        "fortjanst": 5,
+        "deadline": -3,
+        "volym": 6.8
+    },
+    {
+        "id": 2241341360,
+        "bil": 9,
+        "vikt": 2.5,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 4.5
+    },
+    {
+        "id": 2241341485,
+        "bil": 1,
+        "vikt": 1.6,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 10.2
+    },
+    {
+        "id": 2241341490,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 0.7
+    },
+    {
+        "id": 2241341528,
+        "bil": 3,
+        "vikt": 2.8,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 2.9
+    },
+    {
+        "id": 2241341570,
+        "bil": 0,
+        "vikt": 6.4,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 5.6
+    },
+    {
+        "id": 2241341662,
+        "bil": 8,
+        "vikt": 5.8,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 9.5
+    },
+    {
+        "id": 2241341685,
+        "bil": 1,
+        "vikt": 1.3,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 9.5
+    },
+    {
+        "id": 2241341703,
+        "bil": 4,
+        "vikt": 8.9,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 9.4
+    },
+    {
+        "id": 2241341710,
+        "bil": 5,
+        "vikt": 5.1,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 12.4
+    },
+    {
+        "id": 2241341716,
+        "bil": 2,
+        "vikt": 6.3,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 3.0
+    },
+    {
+        "id": 2241341739,
+        "bil": 1,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 10.5
+    },
+    {
+        "id": 2241341788,
+        "bil": 3,
+        "vikt": 5.8,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 5.5
+    },
+    {
+        "id": 2241341910,
+        "bil": 2,
+        "vikt": 7.0,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 3.6
+    },
+    {
+        "id": 2241341911,
+        "bil": 2,
+        "vikt": 11.4,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 14.9
+    },
+    {
+        "id": 2241341915,
+        "bil": 7,
+        "vikt": 1.7,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 8.8
+    },
+    {
+        "id": 2241341923,
+        "bil": 7,
+        "vikt": 1.3,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 10.3
+    },
+    {
+        "id": 2241341924,
+        "bil": 2,
+        "vikt": 9.1,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 2.5
+    },
+    {
+        "id": 2241341938,
+        "bil": 1,
+        "vikt": 0.9,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 18.8
+    },
+    {
+        "id": 2241341945,
+        "bil": 9,
+        "vikt": 0.9,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 6.0
+    },
+    {
+        "id": 2241341965,
+        "bil": 9,
+        "vikt": 5.8,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 6.0
+    },
+    {
+        "id": 2241342055,
+        "bil": 3,
+        "vikt": 4.8,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 1.1
+    },
+    {
+        "id": 2241342069,
+        "bil": 2,
+        "vikt": 3.9,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 4.7
+    },
+    {
+        "id": 2241342081,
+        "bil": 9,
+        "vikt": 10.6,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 7.7
+    },
+    {
+        "id": 2241342102,
+        "bil": 7,
+        "vikt": 11.9,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 8.6
+    },
+    {
+        "id": 2241342106,
+        "bil": 3,
+        "vikt": 2.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 3.5
+    },
+    {
+        "id": 2241342120,
+        "bil": 9,
+        "vikt": 6.7,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 3.0
+    },
+    {
+        "id": 2241342198,
+        "bil": 6,
+        "vikt": 3.1,
+        "fortjanst": 2,
+        "deadline": 5,
+        "volym": 13.4
+    },
+    {
+        "id": 2241342244,
+        "bil": 8,
+        "vikt": 10.3,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 13.8
+    },
+    {
+        "id": 2241342248,
+        "bil": 1,
+        "vikt": 10.1,
+        "fortjanst": 6,
+        "deadline": -4,
+        "volym": 7.6
+    },
+    {
+        "id": 2241342254,
+        "bil": 0,
+        "vikt": 6.9,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 14.8
+    },
+    {
+        "id": 2241342256,
+        "bil": 3,
+        "vikt": 11.2,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 14.5
+    },
+    {
+        "id": 2241342360,
+        "bil": 8,
+        "vikt": 3.8,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 9.7
+    },
+    {
+        "id": 2241342361,
+        "bil": 1,
+        "vikt": 0.7,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 1.9
+    },
+    {
+        "id": 2241342394,
+        "bil": 5,
+        "vikt": 5.5,
+        "fortjanst": 4,
+        "deadline": 6,
+        "volym": 8.6
+    },
+    {
+        "id": 2241342442,
+        "bil": 3,
+        "vikt": 8.6,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 14.6
+    },
+    {
+        "id": 2241342446,
+        "bil": 8,
+        "vikt": 5.9,
+        "fortjanst": 1,
+        "deadline": 2,
+        "volym": 10.0
+    },
+    {
+        "id": 2241342453,
+        "bil": 0,
+        "vikt": 10.7,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 16.3
+    },
+    {
+        "id": 2241342491,
+        "bil": 2,
+        "vikt": 3.0,
+        "fortjanst": 3,
+        "deadline": 0,
+        "volym": 5.9
+    },
+    {
+        "id": 2241342572,
+        "bil": 6,
+        "vikt": 10.1,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 9.0
+    },
+    {
+        "id": 2241342578,
+        "bil": 0,
+        "vikt": 6.3,
+        "fortjanst": 1,
+        "deadline": 8,
+        "volym": 0.2
+    },
+    {
+        "id": 2241342626,
+        "bil": 7,
+        "vikt": 11.8,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 1.6
+    },
+    {
+        "id": 2241342660,
+        "bil": 1,
+        "vikt": 4.6,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 4.7
+    },
+    {
+        "id": 2241342689,
+        "bil": 8,
+        "vikt": 5.7,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 5.6
+    },
+    {
+        "id": 2241342734,
+        "bil": 5,
+        "vikt": 4.3,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 8.3
+    },
+    {
+        "id": 2241342747,
+        "bil": 8,
+        "vikt": 6.9,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 8.3
+    },
+    {
+        "id": 2241342768,
+        "bil": 0,
+        "vikt": 7.5,
+        "fortjanst": 8,
+        "deadline": -4,
+        "volym": 9.1
+    },
+    {
+        "id": 2241342821,
+        "bil": 3,
+        "vikt": 11.4,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 9.3
+    },
+    {
+        "id": 2241342851,
+        "bil": 6,
+        "vikt": 6.7,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 16.8
+    },
+    {
+        "id": 2241342877,
+        "bil": 6,
+        "vikt": 8.5,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 16.0
+    },
+    {
+        "id": 2241342898,
+        "bil": 3,
+        "vikt": 1.6,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 3.1
+    },
+    {
+        "id": 2241342926,
+        "bil": 0,
+        "vikt": 7.6,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 7.1
+    },
+    {
+        "id": 2241342944,
+        "bil": 6,
+        "vikt": 8.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 4.7
+    },
+    {
+        "id": 2241342955,
+        "bil": 6,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 13.6
+    },
+    {
+        "id": 2241342959,
+        "bil": 4,
+        "vikt": 11.0,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 8.0
+    },
+    {
+        "id": 2241343006,
+        "bil": 9,
+        "vikt": 5.6,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 9.9
+    },
+    {
+        "id": 2241343023,
+        "bil": 1,
+        "vikt": 5.1,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 19.0
+    },
+    {
+        "id": 2241343029,
+        "bil": 1,
+        "vikt": 0.1,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 17.3
+    },
+    {
+        "id": 2241343038,
+        "bil": 4,
+        "vikt": 1.0,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 1.9
+    },
+    {
+        "id": 2241343056,
+        "bil": 8,
+        "vikt": 4.9,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 15.6
+    },
+    {
+        "id": 2241343069,
+        "bil": 8,
+        "vikt": 4.0,
+        "fortjanst": 8,
+        "deadline": -3,
+        "volym": 12.6
+    },
+    {
+        "id": 2241343079,
+        "bil": 7,
+        "vikt": 10.4,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 14.2
+    },
+    {
+        "id": 2241343084,
+        "bil": 0,
+        "vikt": 4.1,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 7.4
+    },
+    {
+        "id": 2241343253,
+        "bil": 4,
+        "vikt": 3.5,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 11.4
+    },
+    {
+        "id": 2241343271,
+        "bil": 7,
+        "vikt": 9.9,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 1.5
+    },
+    {
+        "id": 2241343312,
+        "bil": 0,
+        "vikt": 2.3,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 14.5
+    },
+    {
+        "id": 2241343357,
+        "bil": 6,
+        "vikt": 8.1,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 0.9
+    },
+    {
+        "id": 2241343361,
+        "bil": 0,
+        "vikt": 9.6,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 13.1
+    },
+    {
+        "id": 2241343371,
+        "bil": 3,
+        "vikt": 7.8,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 0.5
+    },
+    {
+        "id": 2241343376,
+        "bil": 8,
+        "vikt": 8.6,
+        "fortjanst": 4,
+        "deadline": 6,
+        "volym": 19.0
+    },
+    {
+        "id": 2241343465,
+        "bil": 4,
+        "vikt": 8.0,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 18.8
+    },
+    {
+        "id": 2241343498,
+        "bil": 0,
+        "vikt": 2.5,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 0.4
+    },
+    {
+        "id": 2241343543,
+        "bil": 6,
+        "vikt": 7.4,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 0.2
+    },
+    {
+        "id": 2241343682,
+        "bil": 0,
+        "vikt": 9.6,
+        "fortjanst": 2,
+        "deadline": -1,
+        "volym": 11.2
+    },
+    {
+        "id": 2241343693,
+        "bil": 0,
+        "vikt": 4.0,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 3.8
+    },
+    {
+        "id": 2241343723,
+        "bil": 2,
+        "vikt": 9.1,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 8.2
+    },
+    {
+        "id": 2241343751,
+        "bil": 8,
+        "vikt": 2.0,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 9.3
+    },
+    {
+        "id": 2241343754,
+        "bil": 6,
+        "vikt": 2.5,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 10.6
+    },
+    {
+        "id": 2241343756,
+        "bil": 4,
+        "vikt": 2.5,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 14.0
+    },
+    {
+        "id": 2241343766,
+        "bil": 6,
+        "vikt": 0.4,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 4.1
+    },
+    {
+        "id": 2241343781,
+        "bil": 0,
+        "vikt": 4.7,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 5.7
+    },
+    {
+        "id": 2241343796,
+        "bil": 9,
+        "vikt": 1.7,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 2.3
+    },
+    {
+        "id": 2241343803,
+        "bil": 5,
+        "vikt": 8.6,
+        "fortjanst": 3,
+        "deadline": -1,
+        "volym": 8.9
+    },
+    {
+        "id": 2241343885,
+        "bil": 5,
+        "vikt": 2.5,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 18.2
+    },
+    {
+        "id": 2241343921,
+        "bil": 2,
+        "vikt": 2.5,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 8.2
+    },
+    {
+        "id": 2241343934,
+        "bil": 3,
+        "vikt": 3.3,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 12.2
+    },
+    {
+        "id": 2241343992,
+        "bil": 2,
+        "vikt": 8.2,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 1.9
+    },
+    {
+        "id": 2241344001,
+        "bil": 3,
+        "vikt": 10.8,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 15.9
+    },
+    {
+        "id": 2241344020,
+        "bil": 2,
+        "vikt": 11.3,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 2.1
+    },
+    {
+        "id": 2241344036,
+        "bil": 3,
+        "vikt": 1.2,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 8.5
+    },
+    {
+        "id": 2241344044,
+        "bil": 4,
+        "vikt": 10.1,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 11.0
+    },
+    {
+        "id": 2241344121,
+        "bil": 3,
+        "vikt": 7.0,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 12.4
+    },
+    {
+        "id": 2241344223,
+        "bil": 4,
+        "vikt": 9.3,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 1.4
+    },
+    {
+        "id": 2241344227,
+        "bil": 9,
+        "vikt": 4.9,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 8.3
+    },
+    {
+        "id": 2241344266,
+        "bil": 1,
+        "vikt": 6.7,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 5.5
+    },
+    {
+        "id": 2241344282,
+        "bil": 2,
+        "vikt": 10.8,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 11.4
+    },
+    {
+        "id": 2241344299,
+        "bil": 2,
+        "vikt": 11.8,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 1.1
+    },
+    {
+        "id": 2241344332,
+        "bil": 8,
+        "vikt": 0.3,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 4.7
+    },
+    {
+        "id": 2241344404,
+        "bil": 2,
+        "vikt": 1.4,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 18.9
+    },
+    {
+        "id": 2241344453,
+        "bil": 6,
+        "vikt": 10.0,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 15.6
+    },
+    {
+        "id": 2241344486,
+        "bil": 7,
+        "vikt": 6.1,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 5.2
+    },
+    {
+        "id": 2241344541,
+        "bil": 0,
+        "vikt": 3.5,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 6.1
+    },
+    {
+        "id": 2241344554,
+        "bil": 1,
+        "vikt": 2.3,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 1.3
+    },
+    {
+        "id": 2241344561,
+        "bil": 8,
+        "vikt": 2.8,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 1.4
+    },
+    {
+        "id": 2241344593,
+        "bil": 6,
+        "vikt": 11.4,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 5.0
+    },
+    {
+        "id": 2241344632,
+        "bil": 4,
+        "vikt": 5.1,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 17.1
+    },
+    {
+        "id": 2241344653,
+        "bil": 0,
+        "vikt": 10.2,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 4.0
+    },
+    {
+        "id": 2241344693,
+        "bil": 9,
+        "vikt": 1.0,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 19.3
+    },
+    {
+        "id": 2241344716,
+        "bil": 7,
+        "vikt": 3.9,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 15.3
+    },
+    {
+        "id": 2241344733,
+        "bil": 0,
+        "vikt": 2.6,
+        "fortjanst": 2,
+        "deadline": 8,
+        "volym": 17.5
+    },
+    {
+        "id": 2241344794,
+        "bil": 4,
+        "vikt": 1.3,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 12.7
+    },
+    {
+        "id": 2241344806,
+        "bil": 6,
+        "vikt": 0.8,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 2.7
+    },
+    {
+        "id": 2241344819,
+        "bil": 1,
+        "vikt": 6.2,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 12.8
+    },
+    {
+        "id": 2241344833,
+        "bil": 5,
+        "vikt": 2.9,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 0.5
+    },
+    {
+        "id": 2241344835,
+        "bil": 6,
+        "vikt": 6.5,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 4.5
+    },
+    {
+        "id": 2241344925,
+        "bil": 8,
+        "vikt": 3.0,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 10.7
+    },
+    {
+        "id": 2241344957,
+        "bil": 5,
+        "vikt": 2.1,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 0.8
+    },
+    {
+        "id": 2241344970,
+        "bil": 0,
+        "vikt": 7.9,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 19.8
+    },
+    {
+        "id": 2241344992,
+        "bil": 9,
+        "vikt": 5.8,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 8.0
+    },
+    {
+        "id": 2241345080,
+        "bil": 9,
+        "vikt": 6.3,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 7.6
+    },
+    {
+        "id": 2241345089,
+        "bil": 2,
+        "vikt": 4.0,
+        "fortjanst": 2,
+        "deadline": -3,
+        "volym": 8.9
+    },
+    {
+        "id": 2241345102,
+        "bil": 6,
+        "vikt": 9.6,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 4.5
+    },
+    {
+        "id": 2241345177,
+        "bil": 3,
+        "vikt": 1.0,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 0.4
+    },
+    {
+        "id": 2241345236,
+        "bil": 5,
+        "vikt": 10.1,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 1.0
+    },
+    {
+        "id": 2241345263,
+        "bil": 5,
+        "vikt": 8.7,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 14.5
+    },
+    {
+        "id": 2241345278,
+        "bil": 7,
+        "vikt": 11.2,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 9.4
+    },
+    {
+        "id": 2241345313,
+        "bil": 1,
+        "vikt": 2.1,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 11.1
+    },
+    {
+        "id": 2241345361,
+        "bil": 0,
+        "vikt": 10.6,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 6.3
+    },
+    {
+        "id": 2241345389,
+        "bil": 1,
+        "vikt": 7.0,
+        "fortjanst": 6,
+        "deadline": -2,
+        "volym": 8.1
+    },
+    {
+        "id": 2241345505,
+        "bil": 6,
+        "vikt": 2.5,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 9.6
+    },
+    {
+        "id": 2241345582,
+        "bil": 1,
+        "vikt": 11.0,
+        "fortjanst": 4,
+        "deadline": -2,
+        "volym": 11.7
+    },
+    {
+        "id": 2241345648,
+        "bil": 5,
+        "vikt": 7.0,
+        "fortjanst": 6,
+        "deadline": -2,
+        "volym": 12.1
+    },
+    {
+        "id": 2241345676,
+        "bil": 9,
+        "vikt": 1.7,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 9.4
+    },
+    {
+        "id": 2241345677,
+        "bil": 5,
+        "vikt": 9.3,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 0.8
+    },
+    {
+        "id": 2241345736,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 1.3
+    },
+    {
+        "id": 2241345807,
+        "bil": 0,
+        "vikt": 12.0,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 19.0
+    },
+    {
+        "id": 2241345868,
+        "bil": 8,
+        "vikt": 9.6,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 13.3
+    },
+    {
+        "id": 2241345894,
+        "bil": 2,
+        "vikt": 1.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 14.5
+    },
+    {
+        "id": 2241345955,
+        "bil": 4,
+        "vikt": 10.5,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 15.2
+    },
+    {
+        "id": 2241346116,
+        "bil": 7,
+        "vikt": 7.7,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 6.0
+    },
+    {
+        "id": 2241346188,
+        "bil": 9,
+        "vikt": 2.1,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 4.8
+    },
+    {
+        "id": 2241346201,
+        "bil": 6,
+        "vikt": 10.8,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 13.6
+    },
+    {
+        "id": 2241346247,
+        "bil": 7,
+        "vikt": 5.6,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 0.3
+    },
+    {
+        "id": 2241346309,
+        "bil": 9,
+        "vikt": 2.8,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 14.6
+    },
+    {
+        "id": 2241346386,
+        "bil": 6,
+        "vikt": 1.1,
+        "fortjanst": 2,
+        "deadline": 5,
+        "volym": 17.7
+    },
+    {
+        "id": 2241346464,
+        "bil": 3,
+        "vikt": 2.7,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 5.5
+    },
+    {
+        "id": 2241346539,
+        "bil": 8,
+        "vikt": 6.3,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 13.1
+    },
+    {
+        "id": 2241346598,
+        "bil": 6,
+        "vikt": 4.2,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 10.8
+    },
+    {
+        "id": 2241346611,
+        "bil": 6,
+        "vikt": 4.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 3.5
+    },
+    {
+        "id": 2241346644,
+        "bil": 3,
+        "vikt": 9.2,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 4.7
+    },
+    {
+        "id": 2241346653,
+        "bil": 2,
+        "vikt": 2.7,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 4.9
+    },
+    {
+        "id": 2241346722,
+        "bil": 0,
+        "vikt": 1.6,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 4.2
+    },
+    {
+        "id": 2241346744,
+        "bil": 7,
+        "vikt": 11.0,
+        "fortjanst": 4,
+        "deadline": -5,
+        "volym": 10.0
+    },
+    {
+        "id": 2241346840,
+        "bil": 0,
+        "vikt": 10.4,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 15.8
+    },
+    {
+        "id": 2241346873,
+        "bil": 5,
+        "vikt": 8.5,
+        "fortjanst": 6,
+        "deadline": -3,
+        "volym": 11.6
+    },
+    {
+        "id": 2241346904,
+        "bil": 4,
+        "vikt": 11.4,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 17.5
+    },
+    {
+        "id": 2241346976,
+        "bil": 6,
+        "vikt": 10.9,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 8.6
+    },
+    {
+        "id": 2241346980,
+        "bil": 3,
+        "vikt": 9.0,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 19.5
+    },
+    {
+        "id": 2241347000,
+        "bil": 3,
+        "vikt": 8.4,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 10.3
+    },
+    {
+        "id": 2241347042,
+        "bil": 8,
+        "vikt": 6.1,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 8.6
+    },
+    {
+        "id": 2241347076,
+        "bil": 4,
+        "vikt": 1.3,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 9.5
+    },
+    {
+        "id": 2241347082,
+        "bil": 1,
+        "vikt": 2.9,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 2.7
+    },
+    {
+        "id": 2241347122,
+        "bil": 7,
+        "vikt": 10.3,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 2.8
+    },
+    {
+        "id": 2241347136,
+        "bil": 2,
+        "vikt": 11.1,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 2.0
+    },
+    {
+        "id": 2241347142,
+        "bil": 3,
+        "vikt": 2.0,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 2.9
+    },
+    {
+        "id": 2241347194,
+        "bil": 7,
+        "vikt": 8.1,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 11.9
+    },
+    {
+        "id": 2241347264,
+        "bil": 6,
+        "vikt": 0.1,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 17.5
+    },
+    {
+        "id": 2241347268,
+        "bil": 3,
+        "vikt": 11.2,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 5.2
+    },
+    {
+        "id": 2241347402,
+        "bil": 8,
+        "vikt": 2.4,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 1.8
+    },
+    {
+        "id": 2241347420,
+        "bil": 5,
+        "vikt": 5.3,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 1.8
+    },
+    {
+        "id": 2241347431,
+        "bil": 0,
+        "vikt": 1.5,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 18.8
+    },
+    {
+        "id": 2241347450,
+        "bil": 3,
+        "vikt": 9.4,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 17.4
+    },
+    {
+        "id": 2241347505,
+        "bil": 7,
+        "vikt": 4.2,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 6.7
+    },
+    {
+        "id": 2241347583,
+        "bil": 1,
+        "vikt": 9.3,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 4.6
+    },
+    {
+        "id": 2241347584,
+        "bil": 7,
+        "vikt": 0.8,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 7.8
+    },
+    {
+        "id": 2241347634,
+        "bil": 1,
+        "vikt": 6.4,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 15.7
+    },
+    {
+        "id": 2241347652,
+        "bil": 6,
+        "vikt": 0.6,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 18.9
+    },
+    {
+        "id": 2241347668,
+        "bil": 6,
+        "vikt": 3.6,
+        "fortjanst": 2,
+        "deadline": 5,
+        "volym": 4.5
+    },
+    {
+        "id": 2241347694,
+        "bil": 9,
+        "vikt": 1.9,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 10.1
+    },
+    {
+        "id": 2241347795,
+        "bil": 8,
+        "vikt": 4.3,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 19.6
+    },
+    {
+        "id": 2241347814,
+        "bil": 2,
+        "vikt": 11.7,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 3.5
+    },
+    {
+        "id": 2241347823,
+        "bil": 6,
+        "vikt": 9.6,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 5.9
+    },
+    {
+        "id": 2241347864,
+        "bil": 5,
+        "vikt": 6.1,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 3.3
+    },
+    {
+        "id": 2241347886,
+        "bil": 0,
+        "vikt": 12.0,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 7.7
+    },
+    {
+        "id": 2241347924,
+        "bil": 7,
+        "vikt": 4.6,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 9.9
+    },
+    {
+        "id": 2241347963,
+        "bil": 2,
+        "vikt": 11.0,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 5.3
+    },
+    {
+        "id": 2241347991,
+        "bil": 9,
+        "vikt": 0.7,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 9.6
+    },
+    {
+        "id": 2241348024,
+        "bil": 3,
+        "vikt": 2.4,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 0.2
+    },
+    {
+        "id": 2241348034,
+        "bil": 8,
+        "vikt": 8.8,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 4.4
+    },
+    {
+        "id": 2241348102,
+        "bil": 4,
+        "vikt": 4.7,
+        "fortjanst": 6,
+        "deadline": -1,
+        "volym": 6.9
+    },
+    {
+        "id": 2241348176,
+        "bil": 2,
+        "vikt": 10.9,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 9.7
+    },
+    {
+        "id": 2241348193,
+        "bil": 4,
+        "vikt": 5.9,
+        "fortjanst": 5,
+        "deadline": -3,
+        "volym": 14.7
+    },
+    {
+        "id": 2241348299,
+        "bil": 9,
+        "vikt": 9.8,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 12.4
+    },
+    {
+        "id": 2241348301,
+        "bil": 5,
+        "vikt": 5.8,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 9.1
+    },
+    {
+        "id": 2241348310,
+        "bil": 5,
+        "vikt": 0.8,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 1.2
+    },
+    {
+        "id": 2241348338,
+        "bil": 0,
+        "vikt": 10.0,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 5.6
+    },
+    {
+        "id": 2241348343,
+        "bil": 9,
+        "vikt": 10.7,
+        "fortjanst": 1,
+        "deadline": 5,
+        "volym": 19.9
+    },
+    {
+        "id": 2241348352,
+        "bil": 2,
+        "vikt": 3.8,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 14.8
+    },
+    {
+        "id": 2241348373,
+        "bil": 3,
+        "vikt": 1.9,
+        "fortjanst": 2,
+        "deadline": 0,
+        "volym": 6.5
+    },
+    {
+        "id": 2241348410,
+        "bil": 6,
+        "vikt": 8.3,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 2.3
+    },
+    {
+        "id": 2241348434,
+        "bil": 9,
+        "vikt": 5.3,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 5.2
+    },
+    {
+        "id": 2241348487,
+        "bil": 3,
+        "vikt": 2.8,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 1.0
+    },
+    {
+        "id": 2241348495,
+        "bil": 0,
+        "vikt": 8.5,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 2.9
+    },
+    {
+        "id": 2241348521,
+        "bil": 3,
+        "vikt": 4.9,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 18.7
+    },
+    {
+        "id": 2241348524,
+        "bil": 5,
+        "vikt": 3.8,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 5.4
+    },
+    {
+        "id": 2241348534,
+        "bil": 9,
+        "vikt": 9.8,
+        "fortjanst": 4,
+        "deadline": -5,
+        "volym": 14.2
+    },
+    {
+        "id": 2241348680,
+        "bil": 8,
+        "vikt": 5.3,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 14.0
+    },
+    {
+        "id": 2241348691,
+        "bil": 6,
+        "vikt": 9.0,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 6.3
+    },
+    {
+        "id": 2241348805,
+        "bil": 2,
+        "vikt": 4.9,
+        "fortjanst": 3,
+        "deadline": -2,
+        "volym": 12.1
+    },
+    {
+        "id": 2241348834,
+        "bil": 7,
+        "vikt": 9.6,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 6.9
+    },
+    {
+        "id": 2241348903,
+        "bil": 0,
+        "vikt": 0.3,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 16.8
+    },
+    {
+        "id": 2241348934,
+        "bil": 6,
+        "vikt": 7.1,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 9.1
+    },
+    {
+        "id": 2241349013,
+        "bil": 6,
+        "vikt": 0.6,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 16.7
+    },
+    {
+        "id": 2241349040,
+        "bil": 0,
+        "vikt": 2.4,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 1.9
+    },
+    {
+        "id": 2241349053,
+        "bil": 1,
+        "vikt": 1.6,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 19.6
+    },
+    {
+        "id": 2241349063,
+        "bil": 7,
+        "vikt": 10.1,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 12.6
+    },
+    {
+        "id": 2241349296,
+        "bil": 7,
+        "vikt": 9.6,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 3.7
+    },
+    {
+        "id": 2241349309,
+        "bil": 8,
+        "vikt": 5.5,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 9.5
+    },
+    {
+        "id": 2241349323,
+        "bil": 3,
+        "vikt": 2.5,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 0.2
+    },
+    {
+        "id": 2241349327,
+        "bil": 1,
+        "vikt": 6.6,
+        "fortjanst": 8,
+        "deadline": -2,
+        "volym": 6.6
+    },
+    {
+        "id": 2241349353,
+        "bil": 8,
+        "vikt": 9.8,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 13.6
+    },
+    {
+        "id": 2241349354,
+        "bil": 9,
+        "vikt": 3.0,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 2.5
+    },
+    {
+        "id": 2241349363,
+        "bil": 5,
+        "vikt": 11.9,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 14.3
+    },
+    {
+        "id": 2241349423,
+        "bil": 8,
+        "vikt": 5.7,
+        "fortjanst": 9,
+        "deadline": -2,
+        "volym": 12.8
+    },
+    {
+        "id": 2241349455,
+        "bil": 0,
+        "vikt": 2.6,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 9.9
+    },
+    {
+        "id": 2241349482,
+        "bil": 7,
+        "vikt": 1.1,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 1.4
+    },
+    {
+        "id": 2241349512,
+        "bil": 7,
+        "vikt": 4.7,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 15.3
+    },
+    {
+        "id": 2241349524,
+        "bil": 0,
+        "vikt": 4.8,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 3.4
+    },
+    {
+        "id": 2241349539,
+        "bil": 9,
+        "vikt": 11.1,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 13.6
+    },
+    {
+        "id": 2241349548,
+        "bil": 4,
+        "vikt": 9.0,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 10.3
+    },
+    {
+        "id": 2241349575,
+        "bil": 3,
+        "vikt": 6.5,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 6.2
+    },
+    {
+        "id": 2241349587,
+        "bil": 4,
+        "vikt": 9.6,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 10.5
+    },
+    {
+        "id": 2241349622,
+        "bil": 3,
+        "vikt": 7.0,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 0.3
+    },
+    {
+        "id": 2241349645,
+        "bil": 7,
+        "vikt": 4.1,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 1.2
+    },
+    {
+        "id": 2241349689,
+        "bil": 4,
+        "vikt": 9.2,
+        "fortjanst": 7,
+        "deadline": 0,
+        "volym": 7.6
+    },
+    {
+        "id": 2241349721,
+        "bil": 1,
+        "vikt": 8.2,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 16.7
+    },
+    {
+        "id": 2241349737,
+        "bil": 8,
+        "vikt": 5.3,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 15.2
+    },
+    {
+        "id": 2241349743,
+        "bil": 5,
+        "vikt": 2.2,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 0.2
+    },
+    {
+        "id": 2241349800,
+        "bil": 6,
+        "vikt": 1.4,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 8.2
+    },
+    {
+        "id": 2241349809,
+        "bil": 0,
+        "vikt": 3.2,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 19.2
+    },
+    {
+        "id": 2241349841,
+        "bil": 1,
+        "vikt": 8.2,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 9.6
+    },
+    {
+        "id": 2241349871,
+        "bil": 8,
+        "vikt": 6.6,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 17.3
+    },
+    {
+        "id": 2241349882,
+        "bil": 9,
+        "vikt": 11.5,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 10.6
+    },
+    {
+        "id": 2241349922,
+        "bil": 5,
+        "vikt": 5.9,
+        "fortjanst": 6,
+        "deadline": -2,
+        "volym": 11.0
+    },
+    {
+        "id": 2241349932,
+        "bil": 7,
+        "vikt": 3.4,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 10.9
+    },
+    {
+        "id": 2241349966,
+        "bil": 0,
+        "vikt": 8.4,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 13.7
+    },
+    {
+        "id": 2241349992,
+        "bil": 8,
+        "vikt": 2.8,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 1.0
+    },
+    {
+        "id": 2241350054,
+        "bil": 5,
+        "vikt": 9.2,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 14.5
+    },
+    {
+        "id": 2241350061,
+        "bil": 4,
+        "vikt": 5.4,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 7.5
+    },
+    {
+        "id": 2241350099,
+        "bil": 0,
+        "vikt": 10.6,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 8.2
+    },
+    {
+        "id": 2241350118,
+        "bil": 4,
+        "vikt": 0.8,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 2.3
+    },
+    {
+        "id": 2241350225,
+        "bil": 2,
+        "vikt": 3.9,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 1.2
+    },
+    {
+        "id": 2241350230,
+        "bil": 2,
+        "vikt": 4.1,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 15.7
+    },
+    {
+        "id": 2241350272,
+        "bil": 9,
+        "vikt": 9.4,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 7.1
+    },
+    {
+        "id": 2241350307,
+        "bil": 1,
+        "vikt": 2.0,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 7.8
+    },
+    {
+        "id": 2241350322,
+        "bil": 8,
+        "vikt": 5.2,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 13.1
+    },
+    {
+        "id": 2241350351,
+        "bil": 6,
+        "vikt": 10.4,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 5.5
+    },
+    {
+        "id": 2241350373,
+        "bil": 2,
+        "vikt": 5.0,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 1.4
+    },
+    {
+        "id": 2241350444,
+        "bil": 5,
+        "vikt": 10.0,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 5.5
+    },
+    {
+        "id": 2241350473,
+        "bil": 9,
+        "vikt": 0.1,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 8.0
+    },
+    {
+        "id": 2241350497,
+        "bil": 0,
+        "vikt": 6.7,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 14.4
+    },
+    {
+        "id": 2241350525,
+        "bil": 9,
+        "vikt": 2.1,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 6.0
+    },
+    {
+        "id": 2241350559,
+        "bil": 3,
+        "vikt": 1.2,
+        "fortjanst": 1,
+        "deadline": 5,
+        "volym": 3.7
+    },
+    {
+        "id": 2241350577,
+        "bil": 3,
+        "vikt": 0.4,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 11.1
+    },
+    {
+        "id": 2241350617,
+        "bil": 5,
+        "vikt": 2.4,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 6.9
+    },
+    {
+        "id": 2241350622,
+        "bil": 4,
+        "vikt": 11.8,
+        "fortjanst": 8,
+        "deadline": -3,
+        "volym": 6.8
+    },
+    {
+        "id": 2241350717,
+        "bil": 2,
+        "vikt": 3.0,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 1.0
+    },
+    {
+        "id": 2241350721,
+        "bil": 8,
+        "vikt": 1.2,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 8.2
+    },
+    {
+        "id": 2241350744,
+        "bil": 0,
+        "vikt": 0.9,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 14.0
+    },
+    {
+        "id": 2241350756,
+        "bil": 7,
+        "vikt": 8.3,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 0.7
+    },
+    {
+        "id": 2241350780,
+        "bil": 8,
+        "vikt": 3.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 2.1
+    },
+    {
+        "id": 2241350835,
+        "bil": 8,
+        "vikt": 0.9,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 14.2
+    },
+    {
+        "id": 2241350849,
+        "bil": 7,
+        "vikt": 4.5,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 17.4
+    },
+    {
+        "id": 2241350872,
+        "bil": 5,
+        "vikt": 5.2,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 7.0
+    },
+    {
+        "id": 2241350931,
+        "bil": 5,
+        "vikt": 7.7,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 6.2
+    },
+    {
+        "id": 2241350953,
+        "bil": 6,
+        "vikt": 10.6,
+        "fortjanst": 6,
+        "deadline": -4,
+        "volym": 11.4
+    },
+    {
+        "id": 2241350962,
+        "bil": 9,
+        "vikt": 3.1,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 5.2
+    },
+    {
+        "id": 2241350967,
+        "bil": 8,
+        "vikt": 9.7,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 9.9
+    },
+    {
+        "id": 2241350995,
+        "bil": 8,
+        "vikt": 5.5,
+        "fortjanst": 4,
+        "deadline": -2,
+        "volym": 14.2
+    },
+    {
+        "id": 2241351001,
+        "bil": 9,
+        "vikt": 1.7,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 5.7
+    },
+    {
+        "id": 2241351030,
+        "bil": 4,
+        "vikt": 0.9,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 1.4
+    },
+    {
+        "id": 2241351035,
+        "bil": 6,
+        "vikt": 9.9,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 4.4
+    },
+    {
+        "id": 2241351052,
+        "bil": 4,
+        "vikt": 1.1,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 17.0
+    },
+    {
+        "id": 2241351100,
+        "bil": 1,
+        "vikt": 10.5,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 0.9
+    },
+    {
+        "id": 2241351134,
+        "bil": 5,
+        "vikt": 2.8,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 10.8
+    },
+    {
+        "id": 2241351146,
+        "bil": 6,
+        "vikt": 11.4,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 8.6
+    },
+    {
+        "id": 2241351178,
+        "bil": 3,
+        "vikt": 0.3,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 7.7
+    },
+    {
+        "id": 2241351220,
+        "bil": 8,
+        "vikt": 5.5,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 3.4
+    },
+    {
+        "id": 2241351225,
+        "bil": 9,
+        "vikt": 5.6,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 16.3
+    },
+    {
+        "id": 2241351250,
+        "bil": 5,
+        "vikt": 0.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 2.4
+    },
+    {
+        "id": 2241351283,
+        "bil": 9,
+        "vikt": 1.9,
+        "fortjanst": 4,
+        "deadline": 1,
+        "volym": 14.5
+    },
+    {
+        "id": 2241351289,
+        "bil": 7,
+        "vikt": 4.1,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 6.6
+    },
+    {
+        "id": 2241351320,
+        "bil": 5,
+        "vikt": 6.6,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 5.0
+    },
+    {
+        "id": 2241351346,
+        "bil": 6,
+        "vikt": 3.8,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 16.6
+    },
+    {
+        "id": 2241351421,
+        "bil": 3,
+        "vikt": 4.2,
+        "fortjanst": 4,
+        "deadline": -4,
+        "volym": 10.0
+    },
+    {
+        "id": 2241351466,
+        "bil": 4,
+        "vikt": 4.3,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 3.9
+    },
+    {
+        "id": 2241351472,
+        "bil": 1,
+        "vikt": 1.3,
+        "fortjanst": 3,
+        "deadline": 3,
+        "volym": 3.7
+    },
+    {
+        "id": 2241351494,
+        "bil": 4,
+        "vikt": 4.0,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 19.2
+    },
+    {
+        "id": 2241351496,
+        "bil": 9,
+        "vikt": 3.8,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 17.6
+    },
+    {
+        "id": 2241351539,
+        "bil": 8,
+        "vikt": 7.9,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 8.4
+    },
+    {
+        "id": 2241351647,
+        "bil": 4,
+        "vikt": 10.0,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 17.5
+    },
+    {
+        "id": 2241351707,
+        "bil": 7,
+        "vikt": 7.4,
+        "fortjanst": 5,
+        "deadline": -3,
+        "volym": 8.1
+    },
+    {
+        "id": 2241351724,
+        "bil": 7,
+        "vikt": 6.6,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 16.8
+    },
+    {
+        "id": 2241351752,
+        "bil": 8,
+        "vikt": 1.2,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 3.8
+    },
+    {
+        "id": 2241351820,
+        "bil": 5,
+        "vikt": 10.8,
+        "fortjanst": 1,
+        "deadline": 6,
+        "volym": 5.1
+    },
+    {
+        "id": 2241351825,
+        "bil": 8,
+        "vikt": 8.7,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 6.7
+    },
+    {
+        "id": 2241351853,
+        "bil": 6,
+        "vikt": 7.3,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 4.9
+    },
+    {
+        "id": 2241351885,
+        "bil": 6,
+        "vikt": 9.9,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 6.4
+    },
+    {
+        "id": 2241351901,
+        "bil": 5,
+        "vikt": 5.5,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 8.4
+    },
+    {
+        "id": 2241351912,
+        "bil": 8,
+        "vikt": 8.6,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 5.7
+    },
+    {
+        "id": 2241351940,
+        "bil": 7,
+        "vikt": 2.7,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 5.7
+    },
+    {
+        "id": 2241351980,
+        "bil": 3,
+        "vikt": 0.8,
+        "fortjanst": 2,
+        "deadline": 0,
+        "volym": 12.8
+    },
+    {
+        "id": 2241351987,
+        "bil": 6,
+        "vikt": 8.1,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 11.8
+    },
+    {
+        "id": 2241352010,
+        "bil": 5,
+        "vikt": 10.1,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 18.0
+    },
+    {
+        "id": 2241352069,
+        "bil": 9,
+        "vikt": 10.9,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 18.6
+    },
+    {
+        "id": 2241352073,
+        "bil": 4,
+        "vikt": 3.9,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 6.3
+    },
+    {
+        "id": 2241352090,
+        "bil": 2,
+        "vikt": 7.8,
+        "fortjanst": 3,
+        "deadline": -1,
+        "volym": 11.2
+    },
+    {
+        "id": 2241352096,
+        "bil": 7,
+        "vikt": 8.5,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 10.3
+    },
+    {
+        "id": 2241352102,
+        "bil": 9,
+        "vikt": 3.2,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 2.0
+    },
+    {
+        "id": 2241352108,
+        "bil": 2,
+        "vikt": 11.2,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 0.4
+    },
+    {
+        "id": 2241352128,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 9.8
+    },
+    {
+        "id": 2241352148,
+        "bil": 1,
+        "vikt": 0.3,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 10.5
+    },
+    {
+        "id": 2241352174,
+        "bil": 4,
+        "vikt": 6.0,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 10.7
+    },
+    {
+        "id": 2241352181,
+        "bil": 4,
+        "vikt": 3.3,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 9.5
+    },
+    {
+        "id": 2241352186,
+        "bil": 8,
+        "vikt": 10.2,
+        "fortjanst": 7,
+        "deadline": 6,
+        "volym": 1.5
+    },
+    {
+        "id": 2241352198,
+        "bil": 5,
+        "vikt": 7.1,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 15.9
+    },
+    {
+        "id": 2241352208,
+        "bil": 9,
+        "vikt": 5.0,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 5.7
+    },
+    {
+        "id": 2241352210,
+        "bil": 3,
+        "vikt": 3.6,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 14.9
+    },
+    {
+        "id": 2241352300,
+        "bil": 3,
+        "vikt": 3.0,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 19.3
+    },
+    {
+        "id": 2241352309,
+        "bil": 6,
+        "vikt": 11.0,
+        "fortjanst": 8,
+        "deadline": -2,
+        "volym": 8.5
+    },
+    {
+        "id": 2241352321,
+        "bil": 9,
+        "vikt": 10.2,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 14.7
+    },
+    {
+        "id": 2241352352,
+        "bil": 4,
+        "vikt": 6.0,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 11.7
+    },
+    {
+        "id": 2241352394,
+        "bil": 1,
+        "vikt": 7.6,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 0.7
+    },
+    {
+        "id": 2241352397,
+        "bil": 2,
+        "vikt": 5.9,
+        "fortjanst": 2,
+        "deadline": 4,
+        "volym": 1.8
+    },
+    {
+        "id": 2241352416,
+        "bil": 7,
+        "vikt": 9.2,
+        "fortjanst": 1,
+        "deadline": -1,
+        "volym": 8.0
+    },
+    {
+        "id": 2241352462,
+        "bil": 0,
+        "vikt": 0.2,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 2.9
+    },
+    {
+        "id": 2241352491,
+        "bil": 7,
+        "vikt": 10.7,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 11.6
+    },
+    {
+        "id": 2241352529,
+        "bil": 9,
+        "vikt": 8.7,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 9.2
+    },
+    {
+        "id": 2241352547,
+        "bil": 0,
+        "vikt": 4.8,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 1.0
+    },
+    {
+        "id": 2241352590,
+        "bil": 1,
+        "vikt": 6.3,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 12.2
+    },
+    {
+        "id": 2241352616,
+        "bil": 7,
+        "vikt": 10.1,
+        "fortjanst": 8,
+        "deadline": 8,
+        "volym": 10.6
+    },
+    {
+        "id": 2241352621,
+        "bil": 7,
+        "vikt": 7.9,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 9.5
+    },
+    {
+        "id": 2241352625,
+        "bil": 8,
+        "vikt": 2.2,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 1.6
+    },
+    {
+        "id": 2241352676,
+        "bil": 1,
+        "vikt": 11.4,
+        "fortjanst": 1,
+        "deadline": 3,
+        "volym": 9.2
+    },
+    {
+        "id": 2241352680,
+        "bil": 6,
+        "vikt": 3.9,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 0.4
+    },
+    {
+        "id": 2241352717,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 9.3
+    },
+    {
+        "id": 2241352718,
+        "bil": 8,
+        "vikt": 5.3,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 4.3
+    },
+    {
+        "id": 2241352723,
+        "bil": 4,
+        "vikt": 2.1,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 15.9
+    },
+    {
+        "id": 2241352724,
+        "bil": 8,
+        "vikt": 6.5,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 8.1
+    },
+    {
+        "id": 2241352742,
+        "bil": 3,
+        "vikt": 4.1,
+        "fortjanst": 2,
+        "deadline": 1,
+        "volym": 14.6
+    },
+    {
+        "id": 2241352756,
+        "bil": 0,
+        "vikt": 5.8,
+        "fortjanst": 7,
+        "deadline": 3,
+        "volym": 5.0
+    },
+    {
+        "id": 2241352766,
+        "bil": 1,
+        "vikt": 7.6,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 14.0
+    },
+    {
+        "id": 2241352802,
+        "bil": 0,
+        "vikt": 10.2,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 15.0
+    },
+    {
+        "id": 2241352864,
+        "bil": 3,
+        "vikt": 3.4,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 6.8
+    },
+    {
+        "id": 2241352938,
+        "bil": 2,
+        "vikt": 8.7,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 7.9
+    },
+    {
+        "id": 2241352956,
+        "bil": 4,
+        "vikt": 4.1,
+        "fortjanst": 1,
+        "deadline": 1,
+        "volym": 8.0
+    },
+    {
+        "id": 2241352985,
+        "bil": 4,
+        "vikt": 7.2,
+        "fortjanst": 3,
+        "deadline": -2,
+        "volym": 8.6
+    },
+    {
+        "id": 2241352991,
+        "bil": 4,
+        "vikt": 1.4,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 2.0
+    },
+    {
+        "id": 2241353074,
+        "bil": 2,
+        "vikt": 0.9,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 19.4
+    },
+    {
+        "id": 2241353084,
+        "bil": 2,
+        "vikt": 2.1,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 4.6
+    },
+    {
+        "id": 2241353094,
+        "bil": 0,
+        "vikt": 7.9,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 6.8
+    },
+    {
+        "id": 2241353146,
+        "bil": 3,
+        "vikt": 3.8,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 2.9
+    },
+    {
+        "id": 2241353187,
+        "bil": 2,
+        "vikt": 1.0,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 9.9
+    },
+    {
+        "id": 2241353203,
+        "bil": 8,
+        "vikt": 7.7,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 6.4
+    },
+    {
+        "id": 2241353210,
+        "bil": 2,
+        "vikt": 10.5,
+        "fortjanst": 3,
+        "deadline": 1,
+        "volym": 2.6
+    },
+    {
+        "id": 2241353239,
+        "bil": 5,
+        "vikt": 1.5,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 4.7
+    },
+    {
+        "id": 2241353253,
+        "bil": 0,
+        "vikt": 7.0,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 15.1
+    },
+    {
+        "id": 2241353262,
+        "bil": 0,
+        "vikt": 6.4,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 11.6
+    },
+    {
+        "id": 2241353273,
+        "bil": 1,
+        "vikt": 10.0,
+        "fortjanst": 5,
+        "deadline": 4,
+        "volym": 0.2
+    },
+    {
+        "id": 2241353275,
+        "bil": 6,
+        "vikt": 8.1,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 18.5
+    },
+    {
+        "id": 2241353308,
+        "bil": 7,
+        "vikt": 3.4,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 10.5
+    },
+    {
+        "id": 2241353314,
+        "bil": 8,
+        "vikt": 5.3,
+        "fortjanst": 3,
+        "deadline": 9,
+        "volym": 5.9
+    },
+    {
+        "id": 2241353404,
+        "bil": 4,
+        "vikt": 6.1,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 8.4
+    },
+    {
+        "id": 2241353410,
+        "bil": 2,
+        "vikt": 7.7,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 3.9
+    },
+    {
+        "id": 2241353434,
+        "bil": 5,
+        "vikt": 7.5,
+        "fortjanst": 7,
+        "deadline": 4,
+        "volym": 4.5
+    },
+    {
+        "id": 2241353465,
+        "bil": 2,
+        "vikt": 0.1,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 3.7
+    },
+    {
+        "id": 2241353540,
+        "bil": 6,
+        "vikt": 5.5,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 13.4
+    },
+    {
+        "id": 2241353551,
+        "bil": 9,
+        "vikt": 1.2,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 0.6
+    },
+    {
+        "id": 2241353614,
+        "bil": 3,
+        "vikt": 0.9,
+        "fortjanst": 2,
+        "deadline": 0,
+        "volym": 8.3
+    },
+    {
+        "id": 2241353630,
+        "bil": 8,
+        "vikt": 1.3,
+        "fortjanst": 2,
+        "deadline": 9,
+        "volym": 9.8
+    },
+    {
+        "id": 2241353650,
+        "bil": 8,
+        "vikt": 2.4,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 0.6
+    },
+    {
+        "id": 2241353692,
+        "bil": 1,
+        "vikt": 10.4,
+        "fortjanst": 2,
+        "deadline": 3,
+        "volym": 12.4
+    },
+    {
+        "id": 2241353725,
+        "bil": 1,
+        "vikt": 2.9,
+        "fortjanst": 6,
+        "deadline": 4,
+        "volym": 7.5
+    },
+    {
+        "id": 2241353730,
+        "bil": 5,
+        "vikt": 9.3,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 3.9
+    },
+    {
+        "id": 2241353737,
+        "bil": 0,
+        "vikt": 10.3,
+        "fortjanst": 1,
+        "deadline": 9,
+        "volym": 13.7
+    },
+    {
+        "id": 2241353747,
+        "bil": 5,
+        "vikt": 7.8,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 12.5
+    },
+    {
+        "id": 2241353748,
+        "bil": 7,
+        "vikt": 5.3,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 19.5
+    },
+    {
+        "id": 2241353814,
+        "bil": 9,
+        "vikt": 10.7,
+        "fortjanst": 7,
+        "deadline": 2,
+        "volym": 9.7
+    },
+    {
+        "id": 2241353826,
+        "bil": 4,
+        "vikt": 5.1,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 18.5
+    },
+    {
+        "id": 2241353845,
+        "bil": 4,
+        "vikt": 7.5,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 0.9
+    },
+    {
+        "id": 2241353917,
+        "bil": 2,
+        "vikt": 9.9,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 7.1
+    },
+    {
+        "id": 2241353960,
+        "bil": 9,
+        "vikt": 7.8,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 13.0
+    },
+    {
+        "id": 2241353966,
+        "bil": 8,
+        "vikt": 1.0,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 8.6
+    },
+    {
+        "id": 2241354018,
+        "bil": 3,
+        "vikt": 7.4,
+        "fortjanst": 5,
+        "deadline": 2,
+        "volym": 7.4
+    },
+    {
+        "id": 2241354040,
+        "bil": 2,
+        "vikt": 3.5,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 7.5
+    },
+    {
+        "id": 2241354051,
+        "bil": 4,
+        "vikt": 4.8,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 6.5
+    },
+    {
+        "id": 2241354056,
+        "bil": 2,
+        "vikt": 10.1,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 7.5
+    },
+    {
+        "id": 2241354068,
+        "bil": 4,
+        "vikt": 2.1,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 3.5
+    },
+    {
+        "id": 2241354080,
+        "bil": 2,
+        "vikt": 10.7,
+        "fortjanst": 7,
+        "deadline": 7,
+        "volym": 14.9
+    },
+    {
+        "id": 2241354082,
+        "bil": 4,
+        "vikt": 9.2,
+        "fortjanst": 5,
+        "deadline": -2,
+        "volym": 12.6
+    },
+    {
+        "id": 2241354165,
+        "bil": 3,
+        "vikt": 2.5,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 3.6
+    },
+    {
+        "id": 2241354191,
+        "bil": 1,
+        "vikt": 10.8,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 5.9
+    },
+    {
+        "id": 2241354219,
+        "bil": 5,
+        "vikt": 0.7,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 10.3
+    },
+    {
+        "id": 2241354229,
+        "bil": 4,
+        "vikt": 11.3,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 9.8
+    },
+    {
+        "id": 2241354271,
+        "bil": 3,
+        "vikt": 6.1,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 9.5
+    },
+    {
+        "id": 2241354282,
+        "bil": 6,
+        "vikt": 10.6,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 5.4
+    },
+    {
+        "id": 2241354339,
+        "bil": 5,
+        "vikt": 8.0,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 7.9
+    },
+    {
+        "id": 2241354354,
+        "bil": 2,
+        "vikt": 8.8,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 14.8
+    },
+    {
+        "id": 2241354367,
+        "bil": 7,
+        "vikt": 5.8,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 3.0
+    },
+    {
+        "id": 2241354378,
+        "bil": 9,
+        "vikt": 5.0,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 6.4
+    },
+    {
+        "id": 2241354403,
+        "bil": 5,
+        "vikt": 11.6,
+        "fortjanst": 3,
+        "deadline": 3,
+        "volym": 4.3
+    },
+    {
+        "id": 2241354470,
+        "bil": 5,
+        "vikt": 9.9,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 3.9
+    },
+    {
+        "id": 2241354484,
+        "bil": 5,
+        "vikt": 11.9,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 12.8
+    },
+    {
+        "id": 2241354520,
+        "bil": 2,
+        "vikt": 0.3,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 2.2
+    },
+    {
+        "id": 2241354529,
+        "bil": 5,
+        "vikt": 4.7,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 6.5
+    },
+    {
+        "id": 2241354617,
+        "bil": 2,
+        "vikt": 3.2,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 12.3
+    },
+    {
+        "id": 2241354647,
+        "bil": 0,
+        "vikt": 2.6,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 12.0
+    },
+    {
+        "id": 2241354716,
+        "bil": 7,
+        "vikt": 1.1,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 7.2
+    },
+    {
+        "id": 2241354794,
+        "bil": 0,
+        "vikt": 1.8,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 5.0
+    },
+    {
+        "id": 2241354869,
+        "bil": 2,
+        "vikt": 9.6,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 12.8
+    },
+    {
+        "id": 2241354939,
+        "bil": 6,
+        "vikt": 7.7,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 4.8
+    },
+    {
+        "id": 2241354985,
+        "bil": 8,
+        "vikt": 10.1,
+        "fortjanst": 4,
+        "deadline": 5,
+        "volym": 15.5
+    },
+    {
+        "id": 2241355007,
+        "bil": 2,
+        "vikt": 11.5,
+        "fortjanst": 4,
+        "deadline": 4,
+        "volym": 10.4
+    },
+    {
+        "id": 2241355073,
+        "bil": 4,
+        "vikt": 5.1,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 0.5
+    },
+    {
+        "id": 2241355091,
+        "bil": 0,
+        "vikt": 3.1,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 4.5
+    },
+    {
+        "id": 2241355143,
+        "bil": 7,
+        "vikt": 7.9,
+        "fortjanst": 6,
+        "deadline": 7,
+        "volym": 9.7
+    },
+    {
+        "id": 2241355208,
+        "bil": 6,
+        "vikt": 6.5,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 0.5
+    },
+    {
+        "id": 2241355212,
+        "bil": 1,
+        "vikt": 4.8,
+        "fortjanst": 8,
+        "deadline": -1,
+        "volym": 11.1
+    },
+    {
+        "id": 2241355223,
+        "bil": 7,
+        "vikt": 11.1,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 4.8
+    },
+    {
+        "id": 2241355249,
+        "bil": 9,
+        "vikt": 11.9,
+        "fortjanst": 6,
+        "deadline": 3,
+        "volym": 14.0
+    },
+    {
+        "id": 2241355255,
+        "bil": 0,
+        "vikt": 8.6,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 7.9
+    },
+    {
+        "id": 2241355273,
+        "bil": 6,
+        "vikt": 2.7,
+        "fortjanst": 3,
+        "deadline": 7,
+        "volym": 4.1
+    },
+    {
+        "id": 2241355275,
+        "bil": 0,
+        "vikt": 2.8,
+        "fortjanst": 5,
+        "deadline": 6,
+        "volym": 11.4
+    },
+    {
+        "id": 2241355306,
+        "bil": 6,
+        "vikt": 3.6,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 14.7
+    },
+    {
+        "id": 2241355380,
+        "bil": 6,
+        "vikt": 8.8,
+        "fortjanst": 7,
+        "deadline": -2,
+        "volym": 11.1
+    },
+    {
+        "id": 2241355382,
+        "bil": 7,
+        "vikt": 4.9,
+        "fortjanst": 5,
+        "deadline": 1,
+        "volym": 0.7
+    },
+    {
+        "id": 2241355385,
+        "bil": 9,
+        "vikt": 3.0,
+        "fortjanst": 9,
+        "deadline": 1,
+        "volym": 7.6
+    },
+    {
+        "id": 2241355406,
+        "bil": 8,
+        "vikt": 4.5,
+        "fortjanst": 8,
+        "deadline": 0,
+        "volym": 0.4
+    },
+    {
+        "id": 2241355471,
+        "bil": 4,
+        "vikt": 1.6,
+        "fortjanst": 3,
+        "deadline": 1,
+        "volym": 1.3
+    },
+    {
+        "id": 2241355490,
+        "bil": 9,
+        "vikt": 1.5,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 1.1
+    },
+    {
+        "id": 2241355549,
+        "bil": 0,
+        "vikt": 6.5,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 18.7
+    },
+    {
+        "id": 2241355555,
+        "bil": 7,
+        "vikt": 9.9,
+        "fortjanst": 6,
+        "deadline": -3,
+        "volym": 12.1
+    },
+    {
+        "id": 2241355560,
+        "bil": 8,
+        "vikt": 4.3,
+        "fortjanst": 9,
+        "deadline": 5,
+        "volym": 13.8
+    },
+    {
+        "id": 2241355568,
+        "bil": 3,
+        "vikt": 4.6,
+        "fortjanst": 2,
+        "deadline": 2,
+        "volym": 4.6
+    },
+    {
+        "id": 2241355597,
+        "bil": 8,
+        "vikt": 8.5,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 8.5
+    },
+    {
+        "id": 2241355623,
+        "bil": 7,
+        "vikt": 8.7,
+        "fortjanst": 7,
+        "deadline": 9,
+        "volym": 14.2
+    },
+    {
+        "id": 2241355699,
+        "bil": 6,
+        "vikt": 1.6,
+        "fortjanst": 5,
+        "deadline": 3,
+        "volym": 5.4
+    },
+    {
+        "id": 2241355705,
+        "bil": 5,
+        "vikt": 0.5,
+        "fortjanst": 3,
+        "deadline": 5,
+        "volym": 1.0
+    },
+    {
+        "id": 2241355712,
+        "bil": 6,
+        "vikt": 0.5,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 4.6
+    },
+    {
+        "id": 2241355768,
+        "bil": 8,
+        "vikt": 5.1,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 1.3
+    },
+    {
+        "id": 2241355808,
+        "bil": 6,
+        "vikt": 7.8,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 5.4
+    },
+    {
+        "id": 2241355914,
+        "bil": 8,
+        "vikt": 0.9,
+        "fortjanst": 1,
+        "deadline": 7,
+        "volym": 5.9
+    },
+    {
+        "id": 2241355992,
+        "bil": 6,
+        "vikt": 9.7,
+        "fortjanst": 4,
+        "deadline": 2,
+        "volym": 15.6
+    },
+    {
+        "id": 2241356018,
+        "bil": 9,
+        "vikt": 5.3,
+        "fortjanst": 7,
+        "deadline": 1,
+        "volym": 18.4
+    },
+    {
+        "id": 2241356029,
+        "bil": 4,
+        "vikt": 6.1,
+        "fortjanst": 2,
+        "deadline": 6,
+        "volym": 5.4
+    },
+    {
+        "id": 2241356040,
+        "bil": 1,
+        "vikt": 7.2,
+        "fortjanst": 4,
+        "deadline": 0,
+        "volym": 16.9
+    },
+    {
+        "id": 2241356046,
+        "bil": 2,
+        "vikt": 8.3,
+        "fortjanst": 6,
+        "deadline": -2,
+        "volym": 10.3
+    },
+    {
+        "id": 2241356061,
+        "bil": 2,
+        "vikt": 11.2,
+        "fortjanst": 6,
+        "deadline": 9,
+        "volym": 10.5
+    },
+    {
+        "id": 2241356063,
+        "bil": 8,
+        "vikt": 3.3,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 5.7
+    },
+    {
+        "id": 2241356065,
+        "bil": 1,
+        "vikt": 9.9,
+        "fortjanst": 4,
+        "deadline": -1,
+        "volym": 9.4
+    },
+    {
+        "id": 2241356087,
+        "bil": 8,
+        "vikt": 2.7,
+        "fortjanst": 3,
+        "deadline": 6,
+        "volym": 4.0
+    },
+    {
+        "id": 2241356141,
+        "bil": 3,
+        "vikt": 1.9,
+        "fortjanst": 3,
+        "deadline": 8,
+        "volym": 0.2
+    },
+    {
+        "id": 2241356165,
+        "bil": 2,
+        "vikt": 10.3,
+        "fortjanst": 1,
+        "deadline": 4,
+        "volym": 12.4
+    },
+    {
+        "id": 2241356169,
+        "bil": 5,
+        "vikt": 10.8,
+        "fortjanst": 6,
+        "deadline": 0,
+        "volym": 16.1
+    },
+    {
+        "id": 2241356174,
+        "bil": 6,
+        "vikt": 4.7,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 19.9
+    },
+    {
+        "id": 2241356219,
+        "bil": 4,
+        "vikt": 2.1,
+        "fortjanst": 9,
+        "deadline": 2,
+        "volym": 5.6
+    },
+    {
+        "id": 2241356326,
+        "bil": 4,
+        "vikt": 10.9,
+        "fortjanst": 8,
+        "deadline": 1,
+        "volym": 9.3
+    },
+    {
+        "id": 2241356449,
+        "bil": 0,
+        "vikt": 3.4,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 1.5
+    },
+    {
+        "id": 2241356501,
+        "bil": 2,
+        "vikt": 10.2,
+        "fortjanst": 8,
+        "deadline": 4,
+        "volym": 9.4
+    },
+    {
+        "id": 2241356545,
+        "bil": 3,
+        "vikt": 8.5,
+        "fortjanst": 5,
+        "deadline": 9,
+        "volym": 3.0
+    },
+    {
+        "id": 2241356550,
+        "bil": 7,
+        "vikt": 11.5,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 0.4
+    },
+    {
+        "id": 2241356562,
+        "bil": 8,
+        "vikt": 0.9,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 14.5
+    },
+    {
+        "id": 2241356579,
+        "bil": 6,
+        "vikt": 4.2,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 17.7
+    },
+    {
+        "id": 2241356585,
+        "bil": 5,
+        "vikt": 6.7,
+        "fortjanst": 5,
+        "deadline": -2,
+        "volym": 10.8
+    },
+    {
+        "id": 2241356616,
+        "bil": 1,
+        "vikt": 6.4,
+        "fortjanst": 5,
+        "deadline": -1,
+        "volym": 13.3
+    },
+    {
+        "id": 2241356625,
+        "bil": 9,
+        "vikt": 2.0,
+        "fortjanst": 5,
+        "deadline": 7,
+        "volym": 16.8
+    },
+    {
+        "id": 2241356644,
+        "bil": 9,
+        "vikt": 7.2,
+        "fortjanst": 9,
+        "deadline": 0,
+        "volym": 20.0
+    },
+    {
+        "id": 2241356671,
+        "bil": 6,
+        "vikt": 10.4,
+        "fortjanst": 9,
+        "deadline": 8,
+        "volym": 7.9
+    },
+    {
+        "id": 2241356783,
+        "bil": 5,
+        "vikt": 0.6,
+        "fortjanst": 6,
+        "deadline": 2,
+        "volym": 5.9
+    },
+    {
+        "id": 2241356793,
+        "bil": 5,
+        "vikt": 10.2,
+        "fortjanst": 8,
+        "deadline": 2,
+        "volym": 7.0
+    },
+    {
+        "id": 2241356915,
+        "bil": 4,
+        "vikt": 0.7,
+        "fortjanst": 6,
+        "deadline": 5,
+        "volym": 12.0
+    },
+    {
+        "id": 2241356990,
+        "bil": 1,
+        "vikt": 1.8,
+        "fortjanst": 3,
+        "deadline": 1,
+        "volym": 5.6
+    },
+    {
+        "id": 2241357031,
+        "bil": 4,
+        "vikt": 0.8,
+        "fortjanst": 1,
+        "deadline": 2,
+        "volym": 8.6
+    },
+    {
+        "id": 2241357032,
+        "bil": 4,
+        "vikt": 4.8,
+        "fortjanst": 4,
+        "deadline": 3,
+        "volym": 5.4
+    },
+    {
+        "id": 2241357111,
+        "bil": 6,
+        "vikt": 6.3,
+        "fortjanst": 4,
+        "deadline": 7,
+        "volym": 7.6
+    },
+    {
+        "id": 2241357129,
+        "bil": 4,
+        "vikt": 0.7,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 18.1
+    },
+    {
+        "id": 2241357139,
+        "bil": 8,
+        "vikt": 8.5,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 12.2
+    },
+    {
+        "id": 2241357173,
+        "bil": 1,
+        "vikt": 3.4,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 16.7
+    },
+    {
+        "id": 2241357265,
+        "bil": 3,
+        "vikt": 10.7,
+        "fortjanst": 4,
+        "deadline": 9,
+        "volym": 10.0
+    },
+    {
+        "id": 2241357343,
+        "bil": 6,
+        "vikt": 9.9,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 2.1
+    },
+    {
+        "id": 2241357392,
+        "bil": 4,
+        "vikt": 7.9,
+        "fortjanst": 9,
+        "deadline": 4,
+        "volym": 10.6
+    },
+    {
+        "id": 2241357405,
+        "bil": 6,
+        "vikt": 8.0,
+        "fortjanst": 8,
+        "deadline": 3,
+        "volym": 0.3
+    },
+    {
+        "id": 2241357417,
+        "bil": 8,
+        "vikt": 0.8,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 11.1
+    },
+    {
+        "id": 2241357428,
+        "bil": 3,
+        "vikt": 9.4,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 10.5
+    },
+    {
+        "id": 2241357436,
+        "bil": 0,
+        "vikt": 4.8,
+        "fortjanst": 8,
+        "deadline": 5,
+        "volym": 12.5
+    },
+    {
+        "id": 2241357440,
+        "bil": 5,
+        "vikt": 2.0,
+        "fortjanst": 7,
+        "deadline": 5,
+        "volym": 7.1
+    },
+    {
+        "id": 2241357455,
+        "bil": 6,
+        "vikt": 0.8,
+        "fortjanst": 8,
+        "deadline": 9,
+        "volym": 10.8
+    },
+    {
+        "id": 2241357464,
+        "bil": 6,
+        "vikt": 11.3,
+        "fortjanst": 3,
+        "deadline": -3,
+        "volym": 12.5
+    },
+    {
+        "id": 2241357478,
+        "bil": 2,
+        "vikt": 9.3,
+        "fortjanst": 6,
+        "deadline": 8,
+        "volym": 1.1
+    },
+    {
+        "id": 2241357504,
+        "bil": 0,
+        "vikt": 7.4,
+        "fortjanst": 6,
+        "deadline": 1,
+        "volym": 13.9
+    },
+    {
+        "id": 2241357520,
+        "bil": 5,
+        "vikt": 1.2,
+        "fortjanst": 9,
+        "deadline": 7,
+        "volym": 19.5
+    },
+    {
+        "id": 2241357541,
+        "bil": 1,
+        "vikt": 4.2,
+        "fortjanst": 9,
+        "deadline": 3,
+        "volym": 1.0
+    },
+    {
+        "id": 2241357560,
+        "bil": 9,
+        "vikt": 1.3,
+        "fortjanst": 3,
+        "deadline": 4,
+        "volym": 3.2
+    },
+    {
+        "id": 2241357562,
+        "bil": 4,
+        "vikt": 9.0,
+        "fortjanst": 2,
+        "deadline": -1,
+        "volym": 8.6
+    },
+    {
+        "id": 2241357567,
+        "bil": 0,
+        "vikt": 8.3,
+        "fortjanst": 9,
+        "deadline": 9,
+        "volym": 11.2
+    },
+    {
+        "id": 2241357577,
+        "bil": 5,
+        "vikt": 11.3,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 18.8
+    },
+    {
+        "id": 2241357589,
+        "bil": 7,
+        "vikt": 8.3,
+        "fortjanst": 5,
+        "deadline": 8,
+        "volym": 7.9
+    },
+    {
+        "id": 2241357592,
+        "bil": 8,
+        "vikt": 5.5,
+        "fortjanst": 7,
+        "deadline": 8,
+        "volym": 3.2
+    },
+    {
+        "id": 2241357643,
+        "bil": 3,
+        "vikt": 11.9,
+        "fortjanst": 8,
+        "deadline": 7,
+        "volym": 18.0
+    },
+    {
+        "id": 2241357764,
+        "bil": 8,
+        "vikt": 12.0,
+        "fortjanst": 5,
+        "deadline": 5,
+        "volym": 4.7
+    },
+    {
+        "id": 2241357809,
+        "bil": 8,
+        "vikt": 1.8,
+        "fortjanst": 3,
+        "deadline": 2,
+        "volym": 2.4
+    },
+    {
+        "id": 2241357816,
+        "bil": 2,
+        "vikt": 2.7,
+        "fortjanst": 5,
+        "deadline": 0,
+        "volym": 6.7
+    },
+    {
+        "id": 2241357825,
+        "bil": 2,
+        "vikt": 5.6,
+        "fortjanst": 8,
+        "deadline": 6,
+        "volym": 10.0
+    },
+    {
+        "id": 2241357834,
+        "bil": 1,
+        "vikt": 4.7,
+        "fortjanst": 9,
+        "deadline": 6,
+        "volym": 10.6
+    },
+    {
+        "id": 2241357867,
+        "bil": 9,
+        "vikt": 0.3,
+        "fortjanst": 2,
+        "deadline": 4,
+        "volym": 1.3
+    },
+    {
+        "id": 2241357880,
+        "bil": 8,
+        "vikt": 10.0,
+        "fortjanst": 6,
+        "deadline": 6,
+        "volym": 0.9
+    },
+    {
+        "id": 2241357894,
+        "bil": 1,
+        "vikt": 2.4,
+        "fortjanst": 4,
+        "deadline": 8,
+        "volym": 3.3
+    }
+]
