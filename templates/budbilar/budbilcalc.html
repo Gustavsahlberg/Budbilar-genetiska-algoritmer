@@ -3,6 +3,7 @@
 {% block title %}Billastning{% endblock %}
 
 {% block sidebar %}
+  <a class="btn" href="/paketstatestik">Statestik</a>
   <form method="post" action="{{ url_for('budbil_bp.start_billastning') }}" style="margin:0;">
     <button type="submit" class="btn primary">Starta script</button>
   </form>
@@ -40,7 +41,7 @@
 
       <div class="statrow">
         <strong>Straffavgift kvar i lager</strong>
-        <div class="value">{{ (Total_straffavgift) + ((fitness) + (ns.total_profit)) }}</div>
+        <div class="value">{{ (straff_kvar_lager) }}</div>
       </div>
 
       <div class="statrow">
@@ -62,7 +63,7 @@
 
     <div class="statlist">
       {% for key, b in bilar.items() %}
-        {% set bil_id = key|int + 1 %}
+        {% set bil_id = key|int %}
         {% set bil_paket = paket_med_bil.get(bil_id, []) %}
 
         <details class="pkg">
@@ -91,7 +92,7 @@
                     </div>
                     
                     <div class="statrow">
-                      <strong>profit</strong>
+                      <strong>förtjänst</strong>
                       <div class="value" style="font-size:18px;">{{ b["profit"] }}</div>
                     </div>
                     
